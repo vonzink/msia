@@ -14,9 +14,9 @@ and production configuration are not part of this handoff.
 
 ## Requirements
 
-- Node.js 20 or newer
+- Node.js 20.9.0 or newer (the minimum required by the locked Next.js 16.3.0)
 - npm (the committed `package-lock.json` is authoritative)
-- A Chromium-compatible environment for Playwright and Lighthouse
+- Google Chrome or Chromium installed and discoverable for local Lighthouse runs
 
 The local demo requires no environment variables. `.env.example` documents that
 boundary and contains no values.
@@ -27,7 +27,12 @@ Install the exact locked dependencies:
 
 ```bash
 npm ci
+npx playwright install chromium
 ```
+
+The Playwright command installs its managed Chromium browser for the end-to-end
+suite. Lighthouse runs separately and requires a local Google Chrome or Chromium
+installation.
 
 Start the development server:
 
