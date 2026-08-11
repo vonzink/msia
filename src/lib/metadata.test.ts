@@ -1,3 +1,6 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+
 import { describe, expect, it } from "vitest";
 
 import { legacyRedirects } from "../../next.config";
@@ -5,6 +8,39 @@ import sitemap from "@/app/sitemap";
 import { createPageMetadata } from "@/lib/metadata";
 
 describe("createPageMetadata", () => {
+  it("publishes the approved local social-preview image", () => {
+    const metadata = createPageMetadata({
+      title: "Independent Insurance Guidance",
+      description:
+        "Start a clear conversation with Mountain State Insurance Agency.",
+      path: "/",
+    });
+
+    expect(metadata.openGraph?.images).toEqual([
+      {
+        url: "https://msins.us/msia-social-preview.png",
+        width: 1200,
+        height: 630,
+        alt: "Mountain State Insurance Agency coverage files",
+      },
+    ]);
+    expect(metadata.twitter?.images).toEqual([
+      {
+        url: "https://msins.us/msia-social-preview.png",
+        width: 1200,
+        height: 630,
+        alt: "Mountain State Insurance Agency coverage files",
+      },
+    ]);
+
+    const png = readFileSync(
+      join(process.cwd(), "public/msia-social-preview.png"),
+    );
+    expect(png.subarray(1, 4).toString()).toBe("PNG");
+    expect(png.readUInt32BE(16)).toBe(1200);
+    expect(png.readUInt32BE(20)).toBe(630);
+  });
+
   it("gives distinct public pages distinct titles and canonical URLs", () => {
     const personal = createPageMetadata({
       title: "Personal Insurance",

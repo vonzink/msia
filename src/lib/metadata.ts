@@ -43,6 +43,13 @@ export function absoluteUrl(path: string): string {
   return new URL(path, siteOrigin).toString();
 }
 
+export const socialShareImage = {
+  url: absoluteUrl("/msia-social-preview.png"),
+  width: 1200,
+  height: 630,
+  alt: "Mountain State Insurance Agency coverage files",
+} as const;
+
 export function createPageMetadata({
   title,
   description,
@@ -61,11 +68,13 @@ export function createPageMetadata({
       ...(safeDescription ? { description: safeDescription } : {}),
       url: canonical,
       siteName: "Mountain State Insurance Agency",
+      images: [socialShareImage],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title,
       ...(safeDescription ? { description: safeDescription } : {}),
+      images: [socialShareImage],
     },
   };
 }

@@ -101,6 +101,7 @@ demo routes while the development server is running:
 /demo/service-requests
 /demo/messages
 /demo/appointments
+/demo/renewals
 ```
 
 Scenario overrides are intentionally disabled in production mode. Interactive
