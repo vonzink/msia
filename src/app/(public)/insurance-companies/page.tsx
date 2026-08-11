@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { ArrowRightLeft, Building, CreditCard, FileSearch } from "lucide-react";
 import Link from "next/link";
 
@@ -8,12 +7,14 @@ import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { agencyContent } from "@/content/agency";
 import { publicValue } from "@/content/types";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Insurance Companies",
   description:
     "Understand how a future verified carrier resource directory will support claims, payments, and policy service.",
-};
+  path: "/insurance-companies",
+});
 
 const resourcePurposes = [
   {

@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { CircleDotDashed, UsersRound } from "lucide-react";
 import Link from "next/link";
 
@@ -10,12 +9,14 @@ import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { agencyContent } from "@/content/agency";
 import { publicValue } from "@/content/types";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "About MSIA",
   description:
     "Learn the approved facts behind Mountain State Insurance Agency and the content still awaiting business confirmation.",
-};
+  path: "/about",
+});
 
 const approvalItems = [
   "Complete team biographies, titles, photos, and license details",

@@ -1,15 +1,16 @@
-import type { Metadata } from "next";
 import { Handshake } from "lucide-react";
 
 import { ReferralForm } from "@/components/forms/referral-form";
 import { PageHero } from "@/components/public/page-hero";
 import { Container } from "@/components/ui/container";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Referral Partners",
   description:
     "Preview a local-only MSIA referral experience without submitting client information or uploading a file.",
-};
+  path: "/referrals",
+});
 
 const boundaries = [
   "Do not name or identify a client in the demonstration.",

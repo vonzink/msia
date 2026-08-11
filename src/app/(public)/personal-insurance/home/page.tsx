@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { Building2, Home, KeyRound } from "lucide-react";
 import Link from "next/link";
 
@@ -8,12 +7,14 @@ import { TrustStatement } from "@/components/public/trust-statement";
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { insuranceCategories } from "@/content/insurance";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Home and Property Insurance",
   description:
     "Prepare for a home and property coverage conversation with MSIA without assuming product availability.",
-};
+  path: "/personal-insurance/home",
+});
 
 const homeCategory = insuranceCategories.find(
   (category) => category.id === "home",

@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { CreditCard, ExternalLink } from "lucide-react";
 import Link from "next/link";
 
@@ -6,12 +5,14 @@ import { PageHero } from "@/components/public/page-hero";
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { demoDisclosures } from "@/lib/demo/disclosures";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Payment Guidance",
   description:
     "Find general carrier-payment guidance without entering payment details or making a transaction.",
-};
+  path: "/service/payments",
+});
 
 export default function PaymentsGuidancePage() {
   return (

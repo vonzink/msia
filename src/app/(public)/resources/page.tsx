@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { BookOpenCheck, CheckCircle2, CircleAlert } from "lucide-react";
 
 import { ContactStrip } from "@/components/public/contact-strip";
@@ -6,12 +5,14 @@ import { FAQAccordion } from "@/components/public/faq-accordion";
 import { PageHero } from "@/components/public/page-hero";
 import { Container } from "@/components/ui/container";
 import { publicFaqs } from "@/content/resources";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Resources and FAQs",
   description:
     "Prepare for insurance conversations and understand the limits of the MSIA website demonstration.",
-};
+  path: "/resources",
+});
 
 const preparationItems = [
   "Describe what you want to protect in general terms.",

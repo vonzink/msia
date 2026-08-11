@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { Bike, CarFront, ShipWheel } from "lucide-react";
 import Link from "next/link";
 
@@ -8,12 +7,14 @@ import { TrustStatement } from "@/components/public/trust-statement";
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { insuranceCategories } from "@/content/insurance";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Auto and Recreation Insurance",
   description:
     "Organize drivers, vehicles, usage, and recreational equipment for a clear MSIA coverage conversation.",
-};
+  path: "/personal-insurance/auto-recreation",
+});
 
 const autoCategory = insuranceCategories.find(
   (category) => category.id === "auto",

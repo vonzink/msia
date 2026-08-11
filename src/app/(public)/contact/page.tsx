@@ -1,16 +1,17 @@
-import type { Metadata } from "next";
 import { MessageSquareText } from "lucide-react";
 
 import { ContactForm } from "@/components/forms/contact-form";
 import { QuoteRequestForm } from "@/components/forms/quote-request-form";
 import { PageHero } from "@/components/public/page-hero";
 import { Container } from "@/components/ui/container";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Contact MSIA",
   description:
     "Explore local-only demonstration forms for a general MSIA question or quote conversation.",
-};
+  path: "/contact",
+});
 
 export default function ContactPage() {
   return (

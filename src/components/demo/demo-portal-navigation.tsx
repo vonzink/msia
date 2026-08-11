@@ -133,6 +133,8 @@ export function DemoPortalNavigation() {
           <div
             ref={panelRef}
             id={panelId}
+            role="dialog"
+            aria-label="Demo portal navigation"
             className="absolute inset-x-0 z-50 mt-3 border-t border-white/12 bg-pine p-5 shadow-[0_20px_45px_rgba(18,63,55,0.24)]"
           >
             <nav aria-label="Mobile demo portal navigation">
