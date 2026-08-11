@@ -4,10 +4,12 @@ import { describe, expect, it } from "vitest";
 
 import AboutPage from "@/app/(public)/about/page";
 import BusinessInsurancePage from "@/app/(public)/business-insurance/page";
+import ContactPage from "@/app/(public)/contact/page";
 import InsuranceCompaniesPage from "@/app/(public)/insurance-companies/page";
 import AutoRecreationPage from "@/app/(public)/personal-insurance/auto-recreation/page";
 import HomeInsurancePage from "@/app/(public)/personal-insurance/home/page";
 import PersonalInsurancePage from "@/app/(public)/personal-insurance/page";
+import ReferralsPage from "@/app/(public)/referrals/page";
 import ResourcesPage from "@/app/(public)/resources/page";
 
 const expectedPages: readonly [string, ComponentType, string][] = [
@@ -17,6 +19,8 @@ const expectedPages: readonly [string, ComponentType, string][] = [
   ["Business Insurance", BusinessInsurancePage, "/contact"],
   ["Resources and FAQs", ResourcesPage, "/contact"],
   ["About MSIA", AboutPage, "/contact"],
+  ["Contact MSIA", ContactPage, "#quote-request"],
+  ["Referral Partners", ReferralsPage, "#referral-demo"],
 ];
 
 const historicalCarrierNames = [
