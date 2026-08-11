@@ -90,7 +90,6 @@ export default function HomePage() {
               </Link>
               <Link
                 href="/service"
-                prefetch={false}
                 className={buttonStyles({ variant: "inverse", size: "large" })}
               >
                 Explore Client Services
@@ -215,7 +214,6 @@ export default function HomePage() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:flex-col lg:items-start xl:flex-row">
               <Link
                 href="/service"
-                prefetch={false}
                 className={buttonStyles({ variant: "primary" })}
               >
                 Client Service Center

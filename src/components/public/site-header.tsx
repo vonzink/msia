@@ -17,7 +17,6 @@ export function SiteHeader() {
           </p>
           <Link
             href="/service"
-            prefetch={false}
             className="hidden items-center gap-1.5 underline decoration-wheat/70 underline-offset-4 hover:decoration-wheat sm:inline-flex"
           >
             Explore Client Services
@@ -51,7 +50,6 @@ export function SiteHeader() {
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  prefetch={item.href === "/service" ? false : undefined}
                   className="inline-flex min-h-11 items-center rounded-md px-2.5 text-sm font-bold text-pine hover:bg-prairie/25 xl:px-3.5"
                 >
                   {item.label}
@@ -64,7 +62,6 @@ export function SiteHeader() {
         <div className="hidden min-w-max items-center gap-2 lg:flex">
           <Link
             href="/client-login"
-            prefetch={false}
             className={buttonStyles({ variant: "quiet", size: "small" })}
           >
             Client Login
