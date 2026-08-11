@@ -15,6 +15,7 @@
 /.playwright-cli/
 /.lighthouseci/
 /output/playwright/
+/tests/lighthouse/
 
 # next.js
 /.next/
