@@ -3,17 +3,17 @@
 ## Verification identity
 
 - Verification date: August 11, 2026
-- Application revision verified: `eb04433b5886458096de12cf76e16edcb6316e91`
+- Application revision verified: `3e04e7853d8613990c1bd9a5b760ed569ea78c5e`
 - Canonical production origin: `https://msins.us`
 - Browser engine: Chromium via Playwright 1.62.1
 - Node application: Next.js 16.3.0
 
 The revision above contains the application behavior under test, including the
-browser-proven legacy redirect and accessible demo-drawer fixes. The Playwright
-coverage, Lighthouse configuration, and this verification record are committed
-after the verified application revision. This document therefore does not make
-an impossible self-referential claim about the verification-coverage commit's
-own SHA.
+browser-proven legacy redirect, accessible demo-drawer fixes, and local social
+sharing asset. The Playwright coverage, Lighthouse configuration, and this
+verification record are committed after the verified application revision.
+This document therefore does not make an impossible self-referential claim
+about the verification-coverage commit's own SHA.
 
 ## Quality gate
 
@@ -25,7 +25,7 @@ Every required command completed with exit status 0 on August 11, 2026.
 | `npm run format:check` | 0 | All matched files use Prettier formatting. |
 | `npm run lint` | 0 | No ESLint errors. |
 | `npm run typecheck` | 0 | No TypeScript errors. |
-| `npm test` | 0 | 13 files and 71 tests passed. |
+| `npm test` | 0 | 13 files and 72 tests passed. |
 | `npm run build` | 0 | Next.js production build completed; 33 routes/static artifacts were generated. |
 | `npm run test:e2e` | 0 | 244 Playwright tests passed across four Chromium projects; no tests were skipped. |
 | `npm run test:lighthouse` | 0 | Four desktop Lighthouse runs passed all configured assertions. |
@@ -123,6 +123,17 @@ The approved layered coverage-file composition remains intentional and keeps
 all three file titles legible. Screenshot readiness waits for the final page
 heading, and the Next development indicator is disabled so it cannot pollute
 review images.
+
+## Social sharing asset
+
+Open Graph and Twitter metadata reference the local
+`/msia-social-preview.png` asset with a meaningful alt description. The focused
+metadata test verifies the exact canonical URL, 1200 × 630 dimensions, alt text,
+PNG signature, and on-disk dimensions. The deterministic SVG master remains at
+`docs/assets/msia-social-preview.svg`. The generated PNG was opened at original
+resolution and reviewed for legibility, approved colors and wording, and the
+absence of photos, carrier logos, unsupported facts, testimonials, awards, or
+statistics.
 
 ## Lighthouse results
 
