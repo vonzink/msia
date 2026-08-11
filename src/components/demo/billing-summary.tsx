@@ -20,33 +20,21 @@ export function BillingSummary({
         </span>
       </div>
       <dl className="grid gap-5 p-6 sm:grid-cols-2">
-        <div className="flex gap-3">
-          <CalendarDays
-            aria-hidden="true"
-            className="mt-0.5 text-pine"
-            size={19}
-          />
-          <div>
-            <dt className="text-xs font-bold tracking-[0.08em] text-ink/50 uppercase">
-              Sample due date
-            </dt>
-            <dd className="mt-1 font-bold text-pine">
-              <time dateTime={summary.dueDate}>{summary.dueDate}</time>
-            </dd>
-          </div>
+        <div>
+          <dt className="flex items-center gap-2 text-xs font-bold tracking-[0.08em] text-ink/50 uppercase">
+            <CalendarDays aria-hidden="true" className="text-pine" size={18} />
+            Sample due date
+          </dt>
+          <dd className="mt-2 font-bold text-pine">
+            <time dateTime={summary.dueDate}>{summary.dueDate}</time>
+          </dd>
         </div>
-        <div className="flex gap-3">
-          <ShieldCheck
-            aria-hidden="true"
-            className="mt-0.5 text-pine"
-            size={19}
-          />
-          <div>
-            <dt className="text-xs font-bold tracking-[0.08em] text-ink/50 uppercase">
-              Transaction status
-            </dt>
-            <dd className="mt-1 font-bold text-pine">No payment connection</dd>
-          </div>
+        <div>
+          <dt className="flex items-center gap-2 text-xs font-bold tracking-[0.08em] text-ink/50 uppercase">
+            <ShieldCheck aria-hidden="true" className="text-pine" size={18} />
+            Transaction status
+          </dt>
+          <dd className="mt-2 font-bold text-pine">No payment connection</dd>
         </div>
       </dl>
     </section>

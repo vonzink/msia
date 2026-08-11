@@ -105,7 +105,7 @@ export function DemoPortalNavigation() {
           <nav aria-label="Demo portal navigation" className="mt-9">
             <NavigationLinks />
           </nav>
-          <p className="mt-9 border-t border-white/12 pt-5 text-xs leading-5 text-white/52">
+          <p className="mt-9 border-t border-white/12 pt-5 text-xs leading-5 text-white/62">
             No account session, live policy data, or production integration is
             active.
           </p>
