@@ -45,7 +45,6 @@ export default function ClaimsGuidancePage() {
         </Link>
         <Link
           href="/demo/claims"
-          prefetch={false}
           className={buttonStyles({ variant: "quiet" })}
         >
           Preview a fictional claim

@@ -27,7 +27,6 @@ export default function PolicyChangesPage() {
         </Link>
         <Link
           href="/demo/service-requests"
-          prefetch={false}
           className={buttonStyles({ variant: "quiet" })}
         >
           Preview service requests

@@ -218,11 +218,7 @@ export default function HomePage() {
               >
                 Client Service Center
               </Link>
-              <Link
-                href="/demo"
-                prefetch={false}
-                className={buttonStyles({ variant: "quiet" })}
-              >
+              <Link href="/demo" className={buttonStyles({ variant: "quiet" })}>
                 Explore Demo Portal
               </Link>
             </div>

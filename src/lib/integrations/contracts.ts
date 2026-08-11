@@ -38,9 +38,7 @@ export interface PaymentsProvider {
 }
 
 export interface MessagingProvider {
-  list(
-    scenario?: DemoScenario,
-  ): Promise<
+  list(scenario?: DemoScenario): Promise<
     DemoResult<
       readonly Readonly<{
         id: string;

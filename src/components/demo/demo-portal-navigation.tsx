@@ -44,15 +44,6 @@ function NavigationLinks({ onNavigate }: { onNavigate?: () => void }) {
             <Link
               data-first-demo-link={index === 0 ? "true" : undefined}
               href={item.href}
-              prefetch={
-                item.href.includes("/claims") ||
-                item.href.includes("/payments") ||
-                item.href.includes("/service-requests") ||
-                item.href.includes("/messages") ||
-                item.href.includes("/appointments")
-                  ? false
-                  : undefined
-              }
               onClick={onNavigate}
               className="flex min-h-11 items-center gap-3 rounded-md px-3 text-sm font-bold text-white/76 hover:bg-white/9 hover:text-white"
             >

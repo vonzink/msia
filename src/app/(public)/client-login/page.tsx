@@ -60,7 +60,6 @@ export default function ClientLoginPage() {
             </p>
             <Link
               href="/demo"
-              prefetch={false}
               className={buttonStyles({
                 variant: "secondary",
                 className: "mt-8",

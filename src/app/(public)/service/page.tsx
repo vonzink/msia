@@ -36,25 +36,25 @@ const serviceActions = [
     title: "Documents",
     description:
       "Review the production-login boundary and preview fictional documents in the demo portal.",
-    href: "/client-login",
+    href: "/demo/documents",
   },
   {
     title: "Certificates",
     description:
       "See where certificate requests may live after agency systems and approval steps are connected.",
-    href: "/client-login",
+    href: "/demo/service-requests#certificate-request",
   },
   {
     title: "Questions",
     description:
       "Start with a general, non-sensitive question in the local-only contact demonstration.",
-    href: "/contact#general-question",
+    href: "/demo/messages",
   },
   {
     title: "Appointments",
     description:
       "See the planned service path without scheduling a real meeting or promising availability.",
-    href: "/client-login",
+    href: "/demo/appointments",
   },
 ] as const;
 
@@ -73,11 +73,7 @@ export default function ServicePage() {
         >
           Client Login
         </Link>
-        <Link
-          href="/demo"
-          prefetch={false}
-          className={buttonStyles({ variant: "quiet" })}
-        >
+        <Link href="/demo" className={buttonStyles({ variant: "quiet" })}>
           Explore Demo Portal
         </Link>
       </PageHero>
@@ -136,7 +132,6 @@ export default function ServicePage() {
             </p>
             <Link
               href="/demo"
-              prefetch={false}
               className={buttonStyles({
                 variant: "primary",
                 className: "mt-6",

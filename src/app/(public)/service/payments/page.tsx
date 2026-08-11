@@ -27,7 +27,6 @@ export default function PaymentsGuidancePage() {
         </Link>
         <Link
           href="/demo/payments"
-          prefetch={false}
           className={buttonStyles({ variant: "quiet" })}
         >
           Preview payment routing
