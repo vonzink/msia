@@ -1,0 +1,7 @@
+# Approved planning artifacts are preserved verbatim.
+docs/
+CLAUDE_CODE_BUILD_PROMPT.md
+
+# Generated and dependency output.
+.next/
+node_modules/
