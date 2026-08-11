@@ -17,6 +17,8 @@ export const legacyRedirects = [
 
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1"],
+  devIndicators: false,
+  skipTrailingSlashRedirect: true,
   turbopack: {
     root: import.meta.dirname,
   },
