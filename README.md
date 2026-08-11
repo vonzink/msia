@@ -1,38 +1,126 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# MSIA Next.js Website Rebuild
 
-## Getting Started
+This repository contains the verified Next.js rebuild of the Mountain State
+Insurance Agency (MSIA) marketing site and its clearly labeled client-service
+demo. The experience follows the approved **Local Protection Desk** direction:
+an accessible public website paired with deterministic, fictional service
+workflows.
 
-First, run the development server:
+This handoff is a **local-only demonstration**. It does not authenticate users,
+store or transmit visitor data, connect to agency or carrier systems, accept
+payments, upload files, file claims, or change insurance coverage. No production
+adapter is implemented. Deployment, DNS changes, WordPress changes, credentials,
+and production configuration are not part of this handoff.
+
+## Requirements
+
+- Node.js 20 or newer
+- npm (the committed `package-lock.json` is authoritative)
+- A Chromium-compatible environment for Playwright and Lighthouse
+
+The local demo requires no environment variables. `.env.example` documents that
+boundary and contains no values.
+
+## Install and run locally
+
+Install the exact locked dependencies:
+
+```bash
+npm ci
+```
+
+Start the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000). Stop the server with
+`Control-C`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+To inspect the optimized build locally:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## Quality and verification commands
 
-To learn more about Next.js, take a look at the following resources:
+Run the formatter when intentionally updating files:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run format
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Run each required quality gate:
 
-## Deploy on Vercel
+```bash
+npm run format:check
+npm run lint
+npm run typecheck
+npm test
+npm run build
+npm run test:e2e
+npm run test:lighthouse
+git diff --check
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The end-to-end suite starts its own development server on port `3407` and runs
+all browser journeys at 360x800, 768x1024, 1280x800, and 1440x900. Lighthouse
+starts the previously built production application on port `3417` and writes
+ignored local reports under `tests/lighthouse/`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Demo scenarios and query commands
 
-# msia
+Start `npm run dev`, then use these exact commands on macOS to open the normal
+demo and each supported deterministic list-state query:
+
+```bash
+open 'http://localhost:3000/demo'
+open 'http://localhost:3000/demo/policies?scenario=success'
+open 'http://localhost:3000/demo/policies?scenario=empty'
+open 'http://localhost:3000/demo/policies?scenario=unavailable'
+open 'http://localhost:3000/demo/policies?scenario=error'
+```
+
+The same `?scenario=success`, `?scenario=empty`,
+`?scenario=unavailable`, and `?scenario=error` queries can be appended to these
+demo routes while the development server is running:
+
+```text
+/demo/policies
+/demo/documents
+/demo/claims
+/demo/payments
+/demo/service-requests
+/demo/messages
+/demo/appointments
+```
+
+Scenario overrides are intentionally disabled in production mode. Interactive
+forms expose validation, local-only success, and safe simulated-error behavior
+through their controls and the automated browser suite.
+
+## Handoff documentation
+
+- `docs/verification/MSIA-REBUILD-VERIFICATION.md` records the tested routes,
+  viewports, browser coverage, accessibility review, Lighthouse results, and
+  intentionally absent production integrations.
+- `docs/CONTENT-APPROVALS.md` is the business and legal approval register. Values
+  observed on the former site are evidence to review, not approved facts.
+- `docs/INTEGRATION-HANDOFF.md` maps every current provider contract to the
+  systems, data, security, and operational decisions required for a future real
+  adapter.
+- `docs/RELEASE-CHECKLIST.md` is the mandatory pre-deployment gate.
+
+## Production boundary
+
+The canonical production origin is `https://msins.us`. A future
+`zvzsolutions.com/msia` location may be used only as a non-canonical preview; it
+must not replace the production canonical URL in page metadata, sitemap data,
+structured data, redirects, or launch configuration.
+
+Do not deploy this handoff. Production work may begin only after every blocking
+item in the content approval register, integration handoff, and release checklist
+has an accountable approver and written approval.
