@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { LockKeyhole, MonitorCog, ShieldCheck } from "lucide-react";
 import Link from "next/link";
 
@@ -6,12 +5,14 @@ import { PageHero } from "@/components/public/page-hero";
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { demoDisclosures } from "@/lib/demo/disclosures";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Client Login",
   description:
     "See the MSIA production-login boundary and enter the separate fictional demo portal without supplying credentials.",
-};
+  path: "/client-login",
+});
 
 export default function ClientLoginPage() {
   return (

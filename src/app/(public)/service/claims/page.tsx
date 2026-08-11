@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { LifeBuoy, TriangleAlert } from "lucide-react";
 import Link from "next/link";
 
@@ -6,12 +5,14 @@ import { PageHero } from "@/components/public/page-hero";
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { demoDisclosures } from "@/lib/demo/disclosures";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Claims Guidance",
   description:
     "Safety-first claims guidance that does not present the MSIA demonstration as a live filing system.",
-};
+  path: "/service/claims",
+});
 
 const claimSteps = [
   {

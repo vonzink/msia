@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Archivo, Source_Sans_3 } from "next/font/google";
 
+import { organizationJsonLd, siteOrigin } from "@/lib/metadata";
+
 import "./globals.css";
 
 const archivo = Archivo({
@@ -16,6 +18,7 @@ const sourceSans = Source_Sans_3({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteOrigin),
   title: {
     default: "Mountain State Insurance Agency",
     template: "%s | MSIA",
@@ -38,6 +41,12 @@ export default function RootLayout({
           Skip to main content
         </a>
         {children}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(organizationJsonLd),
+          }}
+        />
       </body>
     </html>
   );

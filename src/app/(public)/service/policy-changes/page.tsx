@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { FilePenLine, ShieldAlert } from "lucide-react";
 import Link from "next/link";
 
@@ -6,12 +5,14 @@ import { PageHero } from "@/components/public/page-hero";
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { demoDisclosures } from "@/lib/demo/disclosures";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Policy Change Guidance",
   description:
     "Prepare a policy-service conversation while keeping real coverage decisions with an authorized representative.",
-};
+  path: "/service/policy-changes",
+});
 
 export default function PolicyChangesPage() {
   return (

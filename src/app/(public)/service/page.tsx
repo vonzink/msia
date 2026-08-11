@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { ClipboardList, Compass, ShieldQuestion } from "lucide-react";
 import Link from "next/link";
 
@@ -6,12 +5,14 @@ import { PageHero } from "@/components/public/page-hero";
 import { ServiceActionCard } from "@/components/public/service-action-card";
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Client Service Center",
   description:
     "Find clear next-step guidance for claims, payments, policy questions, documents, certificates, questions, and appointments.",
-};
+  path: "/service",
+});
 
 const serviceActions = [
   {

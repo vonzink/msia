@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { BriefcaseBusiness, Building2, Truck, UsersRound } from "lucide-react";
 import Link from "next/link";
 
@@ -8,12 +7,14 @@ import { TrustStatement } from "@/components/public/trust-statement";
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { insuranceCategories } from "@/content/insurance";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Business Insurance",
   description:
     "Organize operations, property, people, vehicles, and liability questions for a business insurance conversation with MSIA.",
-};
+  path: "/business-insurance",
+});
 
 const businessCategory = insuranceCategories.find(
   (category) => category.id === "business",

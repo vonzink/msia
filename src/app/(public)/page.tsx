@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import {
   ArrowRight,
   BriefcaseBusiness,
@@ -18,12 +17,14 @@ import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { insuranceCategories } from "@/content/insurance";
 import { publicFaqs, servicePreviewItems } from "@/content/resources";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Independent Insurance Guidance",
   description:
     "Start a clear conversation about personal insurance, business insurance, or current-client service with Mountain State Insurance Agency.",
-};
+  path: "/",
+});
 
 const personalCategories = insuranceCategories.filter(
   (category) => category.id !== "business",

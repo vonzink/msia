@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import { ArrowRight, House } from "lucide-react";
 import Link from "next/link";
 
@@ -8,12 +7,14 @@ import { TrustStatement } from "@/components/public/trust-statement";
 import { buttonStyles } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { personalInsuranceCategories } from "@/content/insurance";
+import { createPageMetadata } from "@/lib/metadata";
 
-export const metadata: Metadata = {
+export const metadata = createPageMetadata({
   title: "Personal Insurance",
   description:
     "Organize home, property, auto, recreation, and personal-liability questions with MSIA.",
-};
+  path: "/personal-insurance",
+});
 
 export default function PersonalInsurancePage() {
   return (
