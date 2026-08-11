@@ -29,6 +29,7 @@ function FooterLinks({
           <li key={item.href}>
             <Link
               href={item.href}
+              prefetch={false}
               className="inline-flex items-center gap-1.5 text-sm font-semibold text-white/82 hover:text-white"
             >
               {item.label}

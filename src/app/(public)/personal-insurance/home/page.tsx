@@ -38,7 +38,7 @@ export default function HomeInsurancePage() {
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
             <div>
-              <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+              <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
                 Build the review from the ground up
               </p>
               <h2 className="mt-4 text-4xl sm:text-5xl">

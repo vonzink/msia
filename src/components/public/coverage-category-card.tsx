@@ -20,7 +20,7 @@ export function CoverageCategoryCard({
     <article className="group relative overflow-hidden rounded-lg border border-pine/15 bg-white p-7 shadow-[0_18px_50px_rgba(18,63,55,0.07)] sm:p-10">
       <div className="flex items-start justify-between gap-6">
         <div>
-          <p className="text-xs font-bold tracking-[0.12em] text-pine/55 uppercase">
+          <p className="text-xs font-bold tracking-[0.12em] text-pine/78 uppercase">
             {eyebrow}
           </p>
           <h3 className="mt-3 text-3xl">{title}</h3>

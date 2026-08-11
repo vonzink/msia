@@ -33,7 +33,7 @@ export default function ResourcesPage() {
       <section className="bg-white py-20 lg:py-28">
         <Container className="grid gap-14 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
           <div>
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               Before you begin
             </p>
             <h2 className="mt-4 text-4xl sm:text-5xl">
@@ -63,7 +63,7 @@ export default function ResourcesPage() {
           </div>
 
           <div>
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               Frequently asked
             </p>
             <h2 className="mt-4 text-4xl sm:text-5xl">Clear answers first.</h2>

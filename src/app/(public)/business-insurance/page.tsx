@@ -37,7 +37,7 @@ export default function BusinessInsurancePage() {
       <section className="bg-white py-20 lg:py-28">
         <Container className="grid gap-12 lg:grid-cols-[0.75fr_1.25fr] lg:gap-20">
           <div>
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               Operations first
             </p>
             <h2 className="mt-4 text-4xl sm:text-5xl">

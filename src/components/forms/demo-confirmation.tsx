@@ -34,7 +34,7 @@ export function DemoConfirmation({
         No information was sent or stored.
       </p>
       <p className="mt-2 leading-7 text-ink/68">{actionStatement}</p>
-      <p className="mt-5 text-sm font-semibold text-pine/65">
+      <p className="mt-5 text-sm font-semibold text-pine/78">
         Demo reference: {reference}
       </p>
       <Button className="mt-7" variant="quiet" onClick={onReset}>

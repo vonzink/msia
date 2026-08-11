@@ -26,11 +26,11 @@ export function PageHero({
         <div className="max-w-4xl">
           <Link
             href="/"
-            className="text-xs font-bold tracking-[0.12em] text-pine/58 uppercase underline decoration-wheat decoration-2 underline-offset-4"
+            className="text-xs font-bold tracking-[0.12em] text-pine/78 uppercase underline decoration-wheat decoration-2 underline-offset-4"
           >
             MSIA home
           </Link>
-          <p className="mt-8 text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+          <p className="mt-8 text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
             {eyebrow}
           </p>
           <h1 className="mt-4 max-w-[14ch] text-5xl sm:text-6xl lg:text-7xl">

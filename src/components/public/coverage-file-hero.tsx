@@ -51,7 +51,7 @@ export function CoverageFileHero() {
             <div className="p-6 sm:p-7">
               <div className="flex items-start justify-between gap-4 border-b border-pine/15 pb-5">
                 <div>
-                  <p className="text-xs font-bold tracking-[0.12em] text-pine/52 uppercase">
+                  <p className="text-xs font-bold tracking-[0.12em] text-pine/78 uppercase">
                     Mountain State Insurance Agency
                   </p>
                   <h2 className="mt-2 font-display text-2xl font-bold tracking-[-0.035em] text-pine">
@@ -62,9 +62,9 @@ export function CoverageFileHero() {
               </div>
 
               <dl className="mt-5 grid grid-cols-[auto_1fr] gap-x-4 gap-y-3 text-sm">
-                <dt className="font-bold text-pine/52">Desk status</dt>
+                <dt className="font-bold text-pine/78">Desk status</dt>
                 <dd className="font-bold text-pine">{file.status}</dd>
-                <dt className="font-bold text-pine/52">Review focus</dt>
+                <dt className="font-bold text-pine/78">Review focus</dt>
                 <dd className="flex flex-wrap gap-1.5">
                   {file.topics.map((topic) => (
                     <span

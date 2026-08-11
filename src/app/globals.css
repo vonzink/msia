@@ -4,6 +4,7 @@
   --pine: #123f37;
   --prairie: #a9d8e6;
   --wheat: #c9a15b;
+  --wheat-ink: #7a5720;
   --paper: #f7f8f4;
   --ink: #18211f;
   --white: #ffffff;
@@ -14,6 +15,7 @@
   --color-pine: var(--pine);
   --color-prairie: var(--prairie);
   --color-wheat: var(--wheat);
+  --color-wheat-ink: var(--wheat-ink);
   --color-paper: var(--paper);
   --color-ink: var(--ink);
   --color-white: var(--white);

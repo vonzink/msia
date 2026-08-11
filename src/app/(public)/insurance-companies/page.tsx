@@ -54,7 +54,7 @@ export default function InsuranceCompaniesPage() {
         <Container>
           <div className="grid gap-10 lg:grid-cols-[0.72fr_1.28fr] lg:gap-20">
             <div>
-              <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+              <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
                 Directory purpose
               </p>
               <h2 className="mt-4 text-4xl sm:text-5xl">

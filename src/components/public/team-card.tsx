@@ -18,7 +18,7 @@ export function TeamCard({
         {initials}
       </div>
       <div>
-        <p className="text-xs font-bold tracking-[0.12em] text-pine/55 uppercase">
+        <p className="text-xs font-bold tracking-[0.12em] text-pine/78 uppercase">
           {role}
         </p>
         <h2 className="mt-2 text-3xl">{name}</h2>

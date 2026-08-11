@@ -41,7 +41,7 @@ export default function ContactPage() {
       >
         <Container className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
           <div>
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               Quote conversation preview
             </p>
             <h2 className="mt-4 text-4xl sm:text-5xl">
@@ -65,7 +65,7 @@ export default function ContactPage() {
       >
         <Container className="grid gap-12 lg:grid-cols-[0.7fr_1.3fr] lg:gap-20">
           <div>
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               General contact preview
             </p>
             <h2 className="mt-4 text-4xl sm:text-5xl">

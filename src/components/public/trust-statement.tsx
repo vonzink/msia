@@ -12,7 +12,7 @@ export function TrustStatement({
   return (
     <aside className="rounded-lg border border-pine/14 bg-prairie/24 p-7 sm:p-10">
       <ShieldCheck aria-hidden="true" className="text-pine" size={28} />
-      <p className="mt-6 text-xs font-bold tracking-[0.12em] text-pine/55 uppercase">
+      <p className="mt-6 text-xs font-bold tracking-[0.12em] text-pine/78 uppercase">
         {eyebrow}
       </p>
       <h2 className="mt-3 max-w-[18ch] text-3xl sm:text-4xl">{title}</h2>

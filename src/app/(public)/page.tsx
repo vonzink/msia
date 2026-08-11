@@ -90,6 +90,7 @@ export default function HomePage() {
               </Link>
               <Link
                 href="/service"
+                prefetch={false}
                 className={buttonStyles({ variant: "inverse", size: "large" })}
               >
                 Explore Client Services
@@ -109,7 +110,7 @@ export default function HomePage() {
         <Container>
           <div className="grid gap-8 lg:grid-cols-[0.72fr_1.28fr] lg:items-end">
             <div>
-              <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+              <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
                 One desk, connected protection
               </p>
               <h2 className="mt-4 max-w-[12ch] text-4xl sm:text-5xl">
@@ -152,7 +153,7 @@ export default function HomePage() {
       <section className="bg-white py-20 lg:py-28">
         <Container>
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               A real sequence, not a shortcut
             </p>
             <h2 className="mt-4 text-4xl sm:text-5xl">
@@ -174,7 +175,7 @@ export default function HomePage() {
                   className="relative border border-pine/14 bg-paper p-7 lg:min-h-72 lg:border-r-0 lg:p-9 lg:last:border-r"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="font-display text-4xl font-bold text-wheat">
+                    <span className="font-display text-4xl font-bold text-wheat-ink">
                       {step.number}
                     </span>
                     <Icon aria-hidden="true" className="text-pine" size={25} />
@@ -200,7 +201,7 @@ export default function HomePage() {
       <section className="bg-prairie/28 py-20 lg:py-28">
         <Container className="grid gap-12 lg:grid-cols-[0.72fr_1.28fr] lg:gap-16">
           <div>
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               For current clients
             </p>
             <h2 className="mt-4 max-w-[11ch] text-4xl sm:text-5xl">
@@ -214,11 +215,16 @@ export default function HomePage() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:flex-col lg:items-start xl:flex-row">
               <Link
                 href="/service"
+                prefetch={false}
                 className={buttonStyles({ variant: "primary" })}
               >
                 Client Service Center
               </Link>
-              <Link href="/demo" className={buttonStyles({ variant: "quiet" })}>
+              <Link
+                href="/demo"
+                prefetch={false}
+                className={buttonStyles({ variant: "quiet" })}
+              >
                 Explore Demo Portal
               </Link>
             </div>
@@ -247,7 +253,7 @@ export default function HomePage() {
           </div>
 
           <div>
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               Questions worth asking
             </p>
             <h2 className="mt-4 text-4xl sm:text-5xl">Begin informed.</h2>
@@ -273,7 +279,7 @@ export default function HomePage() {
       <section className="border-t border-pine/12 bg-white py-16 lg:py-20">
         <Container className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
           <div>
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               Ready to begin?
             </p>
             <h2 className="mt-3 max-w-[18ch] text-3xl sm:text-4xl">

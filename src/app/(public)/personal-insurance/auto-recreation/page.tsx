@@ -37,7 +37,7 @@ export default function AutoRecreationPage() {
       <section className="bg-white py-20 lg:py-28">
         <Container>
           <div className="max-w-3xl">
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               People, equipment, and use
             </p>
             <h2 className="mt-4 text-4xl sm:text-5xl">

@@ -23,7 +23,7 @@ export function FormField({
       <label htmlFor={id} className="block font-bold text-pine">
         {label}
         {required ? (
-          <span aria-hidden="true" className="ml-1 text-sm text-pine/58">
+          <span aria-hidden="true" className="ml-1 text-sm text-pine/78">
             (required)
           </span>
         ) : null}

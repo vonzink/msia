@@ -42,7 +42,7 @@ export default function PersonalInsurancePage() {
       <section className="bg-white py-20 lg:py-28">
         <Container>
           <div className="max-w-3xl">
-            <p className="text-sm font-bold tracking-[0.12em] text-pine/60 uppercase">
+            <p className="text-sm font-bold tracking-[0.12em] text-pine/78 uppercase">
               Two connected starting points
             </p>
             <h2 className="mt-4 text-4xl sm:text-5xl">
@@ -56,11 +56,11 @@ export default function PersonalInsurancePage() {
                 key={category.id}
                 className="grid gap-7 py-10 lg:grid-cols-[0.2fr_0.8fr_1.2fr_auto] lg:items-start"
               >
-                <span className="font-display text-3xl font-bold text-wheat">
+                <span className="font-display text-3xl font-bold text-wheat-ink">
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <div>
-                  <p className="text-xs font-bold tracking-[0.12em] text-pine/50 uppercase">
+                  <p className="text-xs font-bold tracking-[0.12em] text-pine/78 uppercase">
                     {category.eyebrow}
                   </p>
                   <h3 className="mt-2 text-2xl">{category.title}</h3>

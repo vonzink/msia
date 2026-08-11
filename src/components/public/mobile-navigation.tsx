@@ -70,6 +70,7 @@ export function MobileNavigation() {
                   <Link
                     ref={index === 0 ? firstLinkRef : undefined}
                     href={item.href}
+                    prefetch={item.href === "/service" ? false : undefined}
                     onClick={closeMenu}
                     className="flex min-h-12 items-center rounded-md px-3 font-bold text-pine hover:bg-prairie/30"
                   >
@@ -88,6 +89,7 @@ export function MobileNavigation() {
               </Link>
               <Link
                 href="/client-login"
+                prefetch={false}
                 onClick={closeMenu}
                 className={buttonStyles({ variant: "quiet" })}
               >
