@@ -1,0 +1,31 @@
+<section class="msia-contact" aria-label="Get in touch">
+<img class="msia-contact__image" src="{{asset:stills/night}}" alt="">
+<div class="msia-contact__body msia-wrap">
+<h2 class="msia-h2 msia-h2--close">{{closeLine}}</h2>
+<div class="msia-contact__actions">
+<a class="msia-btn msia-btn--white" href="{{officePhoneHref}}">Call {{officePhone}}</a>
+<a class="msia-btn msia-btn--lime" href="{{link:quote}}">Get a quote</a>
+</div>
+</div>
+</section>
+<footer class="msia-footer">
+<div class="msia-footer__body msia-wrap">
+<div class="msia-footer__columns">
+<p><strong>Mountain State Insurance Agency LLC</strong><br>1600 E Interstate Avenue, Suite 4<br>Bismarck, ND 58503</p>
+<p><strong>Licenses</strong><br>North Dakota #19554449<br>Colorado #644858</p>
+<nav class="msia-footer__nav" aria-label="Footer">
+<a class="msia-footer__link" href="{{link:home-insurance}}">Home insurance</a>
+<a class="msia-footer__link" href="{{link:buying-a-home}}">Buying a home</a>
+<a class="msia-footer__link" href="{{link:team}}">Our team</a>
+</nav>
+<nav class="msia-footer__nav" aria-label="Legal">
+<a class="msia-footer__link" href="https://msins.us/privacy-policy">Privacy policy</a>
+<a class="msia-footer__link" href="https://msins.us/terms-disclosures">Terms &amp; disclosures</a>
+</nav>
+</div>
+<div class="msia-footer__disclosures">
+{{> disclosures}}
+</div>
+<p class="msia-footer__copyright">© <span data-year>{{year}}</span> Mountain State Insurance Agency LLC</p>
+</div>
+</footer>

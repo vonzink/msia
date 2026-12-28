@@ -1,0 +1,75 @@
+/* Home insurance page sections, in page order. */
+.msia {
+  /* Policy: the headline, then the parts of a policy beside the live property. */
+  .msia-policy { padding-top: 36px; padding-bottom: 104px; display: flex; flex-direction: column; gap: 40px; }
+  .msia-policy__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px 64px;
+  }
+  .msia-policy__head .msia-h1 { max-width: 11em; }
+  .msia-policy__explorer { display: flex; flex-wrap: wrap; gap: 20px; }
+  .msia-policy__parts { flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; gap: 8px; }
+  .msia-policy__picture {
+    flex: 1.9 1 520px;
+    min-width: 0;
+    position: relative;
+    min-height: clamp(400px, 47vw, 680px);
+    border-radius: 28px;
+    overflow: hidden;
+    background: var(--msia-mist-cool);
+  }
+
+  /* One part of the policy. The open part turns navy and shows its text. */
+  .msia-part { border-radius: 20px; background: #ffffff; color: var(--msia-navy); }
+  .msia-part.is-open { background: var(--msia-navy); color: #ffffff; }
+  .msia-part__title {
+    width: 100%;
+    min-height: 72px;
+    padding: 0 26px;
+    border: 0;
+    background: none;
+    color: inherit;
+    text-align: left;
+    font-family: var(--msia-font-display);
+    font-weight: 500;
+    font-size: 26px;
+    letter-spacing: -0.01em;
+  }
+  .msia-part__body { padding: 0 26px 26px; display: flex; flex-direction: column; gap: 14px; }
+  .msia-part__body p { margin: 0; }
+  .msia-part__body .msia-part__ask { padding-top: 14px; border-top: 1px solid #3a6f79; color: #cfe6a8; }
+
+  /* Forms: the HO-3 and HO-5 comparison table. */
+  .msia-forms { padding-top: 120px; padding-bottom: 120px; display: flex; flex-direction: column; gap: 44px; }
+  .msia-forms__head { align-items: end; gap: 20px 96px; }
+  .msia-forms__scroll { overflow-x: auto; }
+  .msia-compare { width: 100%; min-width: 640px; border-collapse: collapse; text-align: left; font-size: 19px; }
+  .msia-compare th, .msia-compare td { padding: 22px 24px 22px 0; vertical-align: top; }
+  .msia-compare th:last-child, .msia-compare td:last-child { padding-right: 0; }
+  .msia-compare thead { font-family: var(--msia-font-display); font-size: 26px; color: var(--msia-navy); }
+  .msia-compare thead th, .msia-compare thead td { padding-top: 0; padding-bottom: 18px; font-weight: 500; }
+  .msia-compare thead td { width: 26%; }
+  .msia-compare thead th:nth-child(2) { width: 37%; }
+  .msia-compare tbody tr { border-top: 1px solid var(--msia-rule); }
+  .msia-compare tbody tr:first-child { border-top: 2px solid var(--msia-navy); }
+  .msia-compare tbody tr:last-child { border-bottom: 1px solid var(--msia-rule); }
+  .msia-compare tbody th { font-weight: 600; }
+
+  /* Exclusions: the navy band. */
+  .msia-exclusions { --msia-heading-color: currentColor; background: var(--msia-navy); color: #ffffff; }
+  .msia-exclusions__body { padding-top: 112px; padding-bottom: 112px; gap: 48px 96px; }
+  .msia-exclusions__intro { display: flex; flex-direction: column; gap: 20px; }
+  .msia-exclusions__intro .msia-lead { color: #d6e5e7; }
+  .msia-exclusions__list { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; }
+  .msia-exclusions__list li { padding: 22px 0; border-top: 1px solid #3a6f79; }
+  .msia-exclusions__list li:first-child { padding-top: 0; border-top: 0; }
+  .msia-exclusions__list li:last-child { padding-bottom: 0; }
+  .msia-exclusions__list strong { font-family: var(--msia-font-display); font-weight: 500; font-size: 26px; }
+  .msia-exclusions__list span { color: #d6e5e7; }
+
+  /* Questions. */
+  .msia-questions { padding-top: 120px; padding-bottom: 120px; gap: 40px 96px; }
+}

@@ -1,0 +1,30 @@
+{
+  "vars": {
+    "officePhone": "(701) 561-9400",
+    "officePhoneHref": "tel:+17015619400"
+  },
+  "targets": {
+    "local": {
+      "sceneUrl": "msia-scene.js",
+      "assetBase": "assets/",
+      "links": {
+        "home": "home.html",
+        "home-insurance": "home-insurance.html",
+        "buying-a-home": "buying-a-home.html",
+        "quote": "quote.html",
+        "team": "team.html"
+      }
+    },
+    "ghl": {
+      "sceneUrl": "",
+      "assetUrls": {},
+      "links": {
+        "home": "/",
+        "home-insurance": "/home-insurance",
+        "buying-a-home": "/buying-a-home",
+        "quote": "/quote",
+        "team": "/team"
+      }
+    }
+  }
+}

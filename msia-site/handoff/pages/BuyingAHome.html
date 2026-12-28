@@ -1,0 +1,71 @@
+<div style="font-family: 'Funnel Sans', 'Helvetica Neue', Arial, sans-serif; color: #0b2a31; background: #ffffff; font-size: 19px; line-height: 1.5">
+<section style="background: #eef4ec">
+@HEADER@
+<div style="max-width: 1344px; margin: 0 auto; padding: 36px 32px 52px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 72px">
+<h1 style="margin: 0; max-width: 12em; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(42px, 5.1vw, 74px); line-height: 1.02; letter-spacing: -0.035em; color: #034451; text-wrap: balance">Get insured before you get the keys</h1>
+<p style="margin: 0; flex: 0 1 25em; font-size: 21px">Your lender won’t fund the loan without proof of insurance. Here’s what to do, and when.</p>
+</div>
+<div style="position: relative; height: clamp(460px, 46vw, 680px); overflow: hidden; background: #dfeae6">
+@STAGE(sold|A house with a sold sign in the yard|85% 60%)@
+</div>
+</section>
+<section aria-label="Closing timeline" style="position: relative; z-index: 3; max-width: 1344px; margin: -120px auto 0; padding: 0 32px 120px; box-sizing: border-box">
+<div class="k3" style="position: relative; background: linear-gradient(#075260, #03404c); color: #ffffff; border-radius: 28px; padding: clamp(24px, 3vw, 44px); display: flex; flex-direction: column; gap: 32px">
+<div role="group" aria-label="Steps to closing" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr)); gap: 6px 14px">
+<sc-for list="{{steps}}" as="s" hint-placeholder-count="5"><button type="button" aria-pressed="{{s.on}}" onClick="{{s.pick}}" style="min-height: 64px; padding: 14px 0 0; border: 0; border-top: 5px solid {{s.line}}; background: none; color: {{s.fg}}; text-align: left; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 22px; line-height: 1.2">{{s.title}}</button></sc-for>
+</div>
+<div aria-live="polite" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 16px 72px; min-height: 130px">
+<h2 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(28px, 3vw, 42px); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance">{{cur.head}}</h2>
+<p style="margin: 0; font-size: 21px; color: #d6e5e7">{{cur.body}}</p>
+</div>
+</div>
+</section>
+
+<section style="max-width: 1344px; margin: 0 auto; padding: 0 32px 128px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); gap: 44px 96px; align-items: start">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 24px">
+<h2 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.05; letter-spacing: -0.03em; color: #034451; text-wrap: balance">Have these handy when you call</h2>
+<p style="margin: 0; font-size: 21px">Missing a few? Call anyway. We can start with the address.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px"><a href="tel:+17015619400" class="b3" style="@B1@; background: #ffffff; color: #034451; --edge: #b4c8c3">Call (701) 561-9400</a><a href="Quote.dc.html" class="b3" style="@B1@; background: #88c62d; color: #02232b; --edge: #5d8f17">Start a quote</a></div>
+</div>
+<div style="display: flex; flex-direction: column">
+<sc-for list="{{list}}" as="c" hint-placeholder-count="6"><label style="display: flex; align-items: center; gap: 18px; min-height: 64px; border-bottom: 1px solid #cbd9d4; font-size: 21px"><input type="checkbox" checked="{{c.on}}" onChange="{{c.flip}}" style="width: 26px; height: 26px; margin: 0; accent-color: #35744e">{{c.label}}</label></sc-for>
+<p aria-live="polite" style="margin: 20px 0 0; font-weight: 600; color: #175b53">{{tally}}</p>
+</div>
+</section>
+
+<section style="background: #eef4ec">
+<div style="max-width: 1344px; margin: 0 auto; padding: 112px 32px; box-sizing: border-box; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr)); gap: 40px 96px; align-items: start">
+<h2 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(38px, 4.4vw, 62px); line-height: 1.05; letter-spacing: -0.03em; color: #034451; text-wrap: balance">First-time buyer questions</h2>
+<div>
+<details open style="border-bottom: 1px solid #bccdc7; padding: 0 0 24px"><summary style="min-height: 44px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 25px; line-height: 1.3">Do I have to use the insurance my lender suggests?</summary><p style="margin: 6px 0 0">No. You can choose your own agent and policy, as long as it meets the lender’s requirements.</p></details>
+<details style="border-bottom: 1px solid #bccdc7; padding: 22px 0 16px"><summary style="min-height: 44px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 25px; line-height: 1.3">Who pays the bill after closing?</summary><p style="margin: 6px 0 10px">Often your mortgage company, out of an escrow account you pay into each month. If you don’t have escrow, you pay it yourself.</p></details>
+<details style="border-bottom: 1px solid #bccdc7; padding: 22px 0 16px"><summary style="min-height: 44px; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: 25px; line-height: 1.3">What if closing moves?</summary><p style="margin: 6px 0 10px">Tell us as soon as you know, so the policy’s start date can be updated to match.</p></details>
+</div>
+</div>
+</section>
+@FOOT@
+</div>
+<!--JS-->
+const DAY = { night: false, lift: false, view: 'center' };
+const STEPS = [
+  { title: 'Offer accepted', head: 'Call us now, not closing week.', body: 'All we need to start is the address and your closing date. You’ll have time to compare instead of taking whatever is fastest.', scene: { ...DAY, sold: true, truck: false } },
+  { title: 'Inspection', head: 'Send us the inspection report.', body: 'The age of the roof, wiring, plumbing and furnace can all affect price and eligibility. It’s better to find that out here.', scene: { ...DAY, view: 'inside', lift: true, sold: true, truck: false } },
+  { title: 'Pick a policy', head: 'Choose your coverage and deductible.', body: 'We go over the options with you. Your loan sets a minimum. Whether that’s enough for you is a separate question.', scene: { ...DAY, view: 'walk', sold: true, truck: false } },
+  { title: 'Proof to lender', head: 'Your lender gets the paperwork.', body: 'They’ll want proof of insurance before the loan funds. The first year is usually paid at or before closing.', scene: { ...DAY, sold: true, truck: false } },
+  { title: 'Keys', head: 'The policy starts the day it’s yours.', body: 'Set the start date to match closing. Then change your address on your auto policy too.', scene: { night: true, lift: false, view: 'center', sold: false, truck: true } }
+];
+const LIST = ['Property address', 'Closing date', 'Year the home was built', 'Age of the roof', 'Your lender’s name and contact', 'Your current auto policy'];
+class Component extends Page {
+  state = { i: 0, have: [true, false, false, false, false, false] };
+  componentDidMount() { this.startScene({ home: 'house', land: 'nd',  ...STEPS[0].scene }); }
+  renderVals() {
+    const { i, have } = this.state, n = have.filter(Boolean).length;
+    return {
+      ...this.shared(),
+      cur: STEPS[i],
+      steps: STEPS.map((s, k) => ({ title: s.title, on: k === i, line: k <= i ? '#88c62d' : '#3a6f79', fg: k === i ? '#ffffff' : '#b5cdd1', pick: () => { this.setState({ i: k }); this.show(s.scene); } })),
+      list: LIST.map((label, k) => ({ label, on: have[k], flip: () => this.setState({ have: have.map((v, m) => (m === k ? !v : v)) }) })),
+      tally: n === LIST.length ? 'That’s everything. Give us a call.' : n + ' of ' + LIST.length + ' ready'
+    };
+  }
+}

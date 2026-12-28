@@ -1,0 +1,69 @@
+/* Quote page: the steps on one side, the live property on the other. No site header or footer. */
+.msia {
+  .msia-quote { min-height: 900px; display: flex; flex-wrap: wrap; }
+  .msia-quote__form {
+    flex: 1 1 500px;
+    min-width: 0;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 24px clamp(24px, 4vw, 64px) 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+  .msia-quote__picture {
+    flex: 1.75 1 520px;
+    min-width: 0;
+    position: relative;
+    min-height: 460px;
+    background: var(--msia-mist-cool);
+  }
+
+  .msia-quote__top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
+  .msia-quote__logo { display: block; }
+  .msia-quote__logo img { display: block; width: 100px; height: auto; }
+  .msia-quote__phone { padding: 12px 0; color: var(--msia-navy); font-weight: 600; font-size: 18px; }
+  .msia-quote__phone:hover { color: #175b53; }
+
+  /* One bar for each step: done, current, or still to do. */
+  .msia-quote__progress { display: flex; gap: 6px; }
+  .msia-quote__progress span { flex: 1; height: 6px; border-radius: 3px; background: #dbe5e1; }
+  .msia-quote__progress span[data-state='done'] { background: #35744e; }
+  .msia-quote__progress span[data-state='current'] { background: var(--msia-lime); }
+
+  .msia-quote__body { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 28px; }
+  .msia-quote__title { font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em; }
+  .msia-quote__step { display: flex; flex-direction: column; gap: 28px; }
+  .msia-quote__step p { margin: 0; }
+  .msia-quote__options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+    gap: 10px;
+  }
+  .msia-choice--large {
+    min-height: 76px;
+    padding: 0 22px;
+    border-radius: 16px;
+    text-align: left;
+    font-size: 20px;
+    white-space: normal;
+  }
+
+  .msia-field { display: flex; flex-direction: column; gap: 8px; font-weight: 600; }
+  .msia-field__input {
+    height: 60px;
+    box-sizing: border-box;
+    padding: 0 18px;
+    border: 2px solid #8fa8a3;
+    border-radius: 14px;
+    font-size: 20px;
+    font-weight: 400;
+  }
+  .msia-field__input--short { max-width: 220px; }
+  .msia-field__input--select { padding: 0 14px; background-color: #ffffff; }
+
+  .msia-quote__nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; }
+  .msia-quote__back { min-height: 60px; padding: 0 8px; border: 0; background: none; font-weight: 600; text-decoration: underline; }
+  .msia-quote__next { min-height: 60px; margin-left: auto; padding: 0 34px; border: 0; font-size: 20px; }
+  .msia-quote__next:disabled { background-color: #dbe5e1; color: #4b666c; }
+}

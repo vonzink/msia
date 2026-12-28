@@ -1,0 +1,73 @@
+/*
+ * Tokens, type and element defaults.
+ * Every rule sits inside .msia, so GoHighLevel's styles and ours stay apart.
+ * The build flattens the nesting for older browsers.
+ */
+.msia {
+  --msia-navy: #034451;
+  --msia-ink: #0b2a31;
+  --msia-deep: #02303a;
+  --msia-night: #021b22;
+  --msia-lime: #88c62d;
+  --msia-mist: #eef4ec;
+  --msia-mist-cool: #dfeae6;
+  --msia-rule: #cbd9d4;
+  --msia-font-display: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif;
+  --msia-font-body: 'Funnel Sans', 'Helvetica Neue', Arial, sans-serif;
+  --msia-page-width: 1344px;
+  --msia-gutter: 32px;
+
+  font-family: var(--msia-font-body);
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--msia-ink);
+  background: #ffffff;
+
+  /* Links with a class get their look from that class. */
+  a:not([class]) { color: var(--msia-navy); }
+  a:not([class]):hover { color: #175b53; }
+  button, input, select { font: inherit; color: inherit; }
+  button, summary { cursor: pointer; }
+  summary { list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  :focus-visible { outline: 3px solid #35744e; outline-offset: 3px; }
+  /* Scripts show and hide parts with the hidden attribute. It must win over display rules. */
+  [hidden] { display: none !important; }
+
+  /* Centres content at the page width. Sections add their own top and bottom padding. */
+  .msia-wrap {
+    max-width: var(--msia-page-width);
+    margin-inline: auto;
+    padding-inline: var(--msia-gutter);
+    box-sizing: border-box;
+  }
+
+  .msia-h1, .msia-h2, .msia-h3 {
+    margin: 0;
+    font-family: var(--msia-font-display);
+    font-weight: 500;
+  }
+  .msia-h1 {
+    font-size: clamp(42px, 5.1vw, 74px);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    color: var(--msia-navy);
+    text-wrap: balance;
+  }
+  /* Navy on light backgrounds. A coloured band sets --msia-heading-color: currentColor to use its own text colour. */
+  .msia-h2 {
+    font-size: clamp(38px, 4.4vw, 62px);
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: var(--msia-heading-color, var(--msia-navy));
+    text-wrap: balance;
+  }
+  .msia-h2--close {
+    max-width: 11em;
+    font-size: clamp(40px, 4.8vw, 68px);
+    line-height: 1.04;
+  }
+  .msia-h3 { line-height: 1.2; }
+
+  .msia-lead { margin: 0; font-size: 21px; }
+}

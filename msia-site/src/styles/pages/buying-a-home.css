@@ -1,0 +1,89 @@
+/* Buying a home page sections, in page order. */
+.msia {
+  /* Head: the headline, then the live property across the full width. */
+  .msia-buy-head {
+    padding-top: 36px;
+    padding-bottom: 52px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px 72px;
+  }
+  .msia-buy-head .msia-h1 { max-width: 12em; }
+  .msia-buy-head .msia-lead { flex: 0 1 25em; }
+  .msia-buy-stage {
+    position: relative;
+    height: clamp(460px, 46vw, 680px);
+    overflow: hidden;
+    background: var(--msia-mist-cool);
+  }
+
+  /* Timeline: the panel that overlaps the picture. Each step moves the live property. */
+  .msia-timeline { position: relative; z-index: 3; margin-top: -120px; padding-bottom: 120px; }
+  .msia-timeline__panel {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: clamp(24px, 3vw, 44px);
+    border-radius: 28px;
+    background: linear-gradient(#075260, #03404c);
+    color: #ffffff;
+  }
+  .msia-timeline__steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(170px, 100%), 1fr));
+    gap: 6px 14px;
+  }
+  /* The line above a step turns lime when the step is reached. The current step is white. */
+  .msia-timeline__step {
+    min-height: 64px;
+    padding: 14px 0 0;
+    border: 0;
+    border-top: 5px solid #3a6f79;
+    background: none;
+    color: #b5cdd1;
+    text-align: left;
+    font-family: var(--msia-font-display);
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 1.2;
+  }
+  .msia-timeline__step.is-reached { border-top-color: var(--msia-lime); }
+  .msia-timeline__step[aria-pressed='true'] { color: #ffffff; }
+  .msia-timeline__details { min-height: 130px; }
+  .msia-timeline__detail {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
+    gap: 16px 72px;
+  }
+  .msia-timeline__detail h2 {
+    margin: 0;
+    font-family: var(--msia-font-display);
+    font-weight: 500;
+    font-size: clamp(28px, 3vw, 42px);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  .msia-timeline__detail p { margin: 0; font-size: 21px; color: #d6e5e7; }
+
+  /* Checklist: what to have ready, with a running count. */
+  .msia-checklist { padding-bottom: 128px; gap: 44px 96px; }
+  .msia-checklist__intro { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+  .msia-checklist__list { display: flex; flex-direction: column; }
+  .msia-checklist__item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    min-height: 64px;
+    border-bottom: 1px solid var(--msia-rule);
+    font-size: 21px;
+  }
+  .msia-checklist__item input { width: 26px; height: 26px; margin: 0; accent-color: #35744e; }
+  .msia-checklist__tally { margin: 20px 0 0; font-weight: 600; color: #175b53; }
+
+  /* Questions. */
+  .msia-buy-questions { --msia-faq-rule: #bccdc7; }
+  .msia-buy-questions__body { padding-top: 112px; padding-bottom: 112px; gap: 40px 96px; }
+}

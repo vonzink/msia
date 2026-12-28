@@ -1,0 +1,60 @@
+<!--
+title: Get a quote: Mountain State Insurance
+-->
+<div class="msia-quote">
+<form class="msia-quote__form" novalidate data-quote-form>
+<div class="msia-quote__top">
+<a class="msia-quote__logo" href="{{link:home}}"><img src="{{asset:photos/msia-logo}}" alt="Mountain State Insurance Agency LLC, home"></a>
+<a class="msia-quote__phone" href="{{officePhoneHref}}">Rather talk? {{officePhone}}</a>
+</div>
+<div class="msia-quote__progress" role="progressbar" aria-label="Quote progress" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" data-quote-progress><span data-state="current"></span><span data-state="todo"></span><span data-state="todo"></span><span data-state="todo"></span></div>
+<div class="msia-quote__body">
+<h1 class="msia-h1 msia-quote__title" tabindex="-1" data-quote-title>What do you live in?</h1>
+
+<div class="msia-quote__step" data-quote-step data-title="What do you live in?">
+<div class="msia-quote__options">
+<button type="button" class="msia-choice msia-choice--large" data-pick="home" data-value="house" aria-pressed="false">House</button>
+<button type="button" class="msia-choice msia-choice--large" data-pick="home" data-value="renters" aria-pressed="false">Apartment</button>
+<button type="button" class="msia-choice msia-choice--large" data-pick="home" data-value="condo" aria-pressed="false">Condo</button>
+<button type="button" class="msia-choice msia-choice--large" data-pick="home" data-value="manufactured" aria-pressed="false">Manufactured home</button>
+<button type="button" class="msia-choice msia-choice--large" data-pick="home" data-value="cabin" aria-pressed="false">Cabin or second home</button>
+<button type="button" class="msia-choice msia-choice--large" data-pick="home" data-value="none" aria-pressed="false">Just my vehicles</button>
+</div>
+</div>
+
+<div class="msia-quote__step" data-quote-step data-title="What’s in the driveway?" hidden>
+<p>Pick any that apply, or skip it.</p>
+<div class="msia-quote__options">
+<button type="button" class="msia-choice msia-choice--large" data-toggle="truck" aria-pressed="false">A truck</button>
+<button type="button" class="msia-choice msia-choice--large" data-toggle="car" aria-pressed="false">A car</button>
+</div>
+</div>
+
+<div class="msia-quote__step" data-quote-step data-title="Where is it?" hidden>
+<div class="msia-quote__options">
+<button type="button" class="msia-choice msia-choice--large" data-pick="land" data-value="nd" aria-pressed="true">North Dakota</button>
+<button type="button" class="msia-choice msia-choice--large" data-pick="land" data-value="co" aria-pressed="false">Colorado</button>
+</div>
+<label class="msia-field">ZIP code<input class="msia-field__input msia-field__input--short msia-inset" type="text" name="zip" inputmode="numeric" autocomplete="postal-code"></label>
+</div>
+
+<div class="msia-quote__step" data-quote-step data-title="Who should we call?" hidden>
+<label class="msia-field">Your name<input class="msia-field__input msia-inset" type="text" name="name" autocomplete="name"></label>
+<label class="msia-field">Phone<input class="msia-field__input msia-inset" type="tel" name="phone" autocomplete="tel"></label>
+<label class="msia-field">Best time to call<select class="msia-field__input msia-field__input--select msia-inset" name="when"><option value="Any time">Any time</option><option value="Morning">Morning</option><option value="Afternoon">Afternoon</option></select></label>
+</div>
+
+<div class="msia-quote__step" data-quote-step hidden>
+<p class="msia-lead" data-quote-summary></p>
+<p>You’re not covered yet. Coverage starts only when an authorized representative or the carrier confirms it.</p>
+</div>
+</div>
+<div class="msia-quote__nav">
+<button type="button" class="msia-quote__back" data-quote-back hidden>Back</button>
+<button type="submit" class="msia-btn msia-btn--lime msia-quote__next" data-quote-next disabled>Next</button>
+</div>
+</form>
+<div class="msia-quote__picture">
+{{> stage poster="stills/quote" alt="An empty lot, waiting for a home" position="50% 50%"}}
+</div>
+</div>
