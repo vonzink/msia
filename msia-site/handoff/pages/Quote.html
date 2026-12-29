@@ -1,0 +1,82 @@
+<div style="font-family: 'Funnel Sans', 'Helvetica Neue', Arial, sans-serif; color: #0b2a31; background: #ffffff; font-size: 19px; line-height: 1.5; min-height: 900px; display: flex; flex-wrap: wrap">
+<div style="flex: 1 1 500px; min-width: 0; box-sizing: border-box; padding: 24px clamp(24px, 4vw, 64px) 40px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px">
+<a href="Home.dc.html" style="display: block"><img src="@LOGO@" alt="Mountain State Insurance Agency LLC, home" style="display: block; width: 100px; height: auto"></a>
+<a href="tel:+17015619400" style="padding: 12px 0; font-weight: 600; font-size: 18px">Rather talk? (701) 561-9400</a>
+</div>
+<div role="progressbar" aria-label="Quote progress" aria-valuemin="0" aria-valuemax="4" aria-valuenow="{{step}}" style="display: flex; gap: 6px"><sc-for list="{{bars}}" as="b" hint-placeholder-count="4"><span style="flex: 1; height: 6px; border-radius: 3px; background: {{b.c}}"></span></sc-for></div>
+<div style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 28px">
+<sc-if value="{{is0}}" hint-placeholder-val="{{ true }}">
+<h1 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em; color: #034451">What do you live in?</h1>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 10px"><sc-for list="{{homes}}" as="o" hint-placeholder-count="6"><button type="button" aria-pressed="{{o.on}}" onClick="{{o.pick}}" class="c3" style="min-height: 76px; padding: 0 22px; border: 2px solid {{o.line}}; border-radius: 16px; background: {{o.bg}}; text-align: left; font-weight: 500; font-size: 20px">{{o.label}}</button></sc-for></div>
+</sc-if>
+<sc-if value="{{is1}}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em; color: #034451">What’s in the driveway?</h1>
+<p style="margin: 0">Pick any that apply, or skip it.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 10px"><sc-for list="{{cars}}" as="o" hint-placeholder-count="2"><button type="button" aria-pressed="{{o.on}}" onClick="{{o.pick}}" class="c3" style="min-height: 76px; padding: 0 22px; border: 2px solid {{o.line}}; border-radius: 16px; background: {{o.bg}}; text-align: left; font-weight: 500; font-size: 20px">{{o.label}}</button></sc-for></div>
+</sc-if>
+<sc-if value="{{is2}}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em; color: #034451">Where is it?</h1>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); gap: 10px"><sc-for list="{{states}}" as="o" hint-placeholder-count="2"><button type="button" aria-pressed="{{o.on}}" onClick="{{o.pick}}" class="c3" style="min-height: 76px; padding: 0 22px; border: 2px solid {{o.line}}; border-radius: 16px; background: {{o.bg}}; text-align: left; font-weight: 500; font-size: 20px">{{o.label}}</button></sc-for></div>
+<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 600">ZIP code<input type="text" inputmode="numeric" autocomplete="postal-code" value="{{zip}}" onChange="{{setZip}}" class="i3" style="height: 60px; max-width: 220px; box-sizing: border-box; padding: 0 18px; border: 2px solid #8fa8a3; border-radius: 14px; font-size: 20px; font-weight: 400"></label>
+</sc-if>
+<sc-if value="{{is3}}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em; color: #034451">Who should we call?</h1>
+<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 600">Your name<input type="text" autocomplete="name" value="{{name}}" onChange="{{setName}}" class="i3" style="height: 60px; box-sizing: border-box; padding: 0 18px; border: 2px solid #8fa8a3; border-radius: 14px; font-size: 20px; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 600">Phone<input type="tel" autocomplete="tel" value="{{phone}}" onChange="{{setPhone}}" class="i3" style="height: 60px; box-sizing: border-box; padding: 0 18px; border: 2px solid #8fa8a3; border-radius: 14px; font-size: 20px; font-weight: 400"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-weight: 600">Best time to call<select value="{{when}}" onChange="{{setWhen}}" class="i3" style="height: 60px; box-sizing: border-box; padding: 0 14px; border: 2px solid #8fa8a3; border-radius: 14px; background: #ffffff; font-size: 20px; font-weight: 400"><option value="Any time">Any time</option><option value="Morning">Morning</option><option value="Afternoon">Afternoon</option></select></label>
+</sc-if>
+<sc-if value="{{is4}}" hint-placeholder-val="{{ false }}">
+<h1 style="margin: 0; font-family: 'Funnel Display', 'Helvetica Neue', Arial, sans-serif; font-weight: 500; font-size: clamp(36px, 3.6vw, 52px); line-height: 1.05; letter-spacing: -0.03em; color: #034451; text-wrap: balance">{{thanks}}</h1>
+<p style="margin: 0; font-size: 21px">{{summary}}</p>
+<p style="margin: 0">You’re not covered yet. Coverage starts only when an authorized representative or the carrier confirms it.</p>
+</sc-if>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; min-height: 60px">
+<sc-if value="{{canBack}}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{back}}" style="min-height: 60px; padding: 0 8px; border: 0; background: none; font-weight: 600; text-decoration: underline">Back</button></sc-if>
+<sc-if value="{{canNext}}" hint-placeholder-val="{{ true }}"><button type="button" onClick="{{next}}" disabled="{{blocked}}" class="b3" style="--edge: #5d8f17; min-height: 60px; margin-left: auto; padding: 0 34px; border: 0; border-radius: 14px; background: {{nextBg}}; color: {{nextFg}}; font-weight: 600; font-size: 20px">{{nextLabel}}</button></sc-if>
+</div>
+</div>
+<div style="flex: 1.75 1 520px; min-width: 0; position: relative; min-height: 460px; background: #dfeae6">
+@STAGE(quote|An empty lot, waiting for a home)@
+</div>
+</div>
+<!--JS-->
+const HOMES = [['house', 'House'], ['renters', 'Apartment'], ['condo', 'Condo'], ['manufactured', 'Manufactured home'], ['cabin', 'Cabin or second home'], ['none', 'Just my vehicles']];
+const NAMES = { house: 'home', renters: 'renters', condo: 'condo', manufactured: 'manufactured home', cabin: 'second home' };
+const look = (on) => ({ on, line: on ? '#034451' : '#c3d2cd', bg: on ? '#e4f1d0' : '#ffffff' });
+
+class Component extends Page {
+  state = { step: 0, home: '', truck: false, car: false, land: 'nd', zip: '', name: '', phone: '', when: 'Any time' };
+  componentDidMount() {
+    let saved = null;
+    try { saved = JSON.parse(localStorage.getItem('msia-build')); localStorage.removeItem('msia-build'); } catch (e) { /* start empty */ }
+    this.startScene({ home: 'none', truck: false, car: false, land: 'nd', view: 'quote' }, () => {
+      if (saved) this.put({ home: saved.home, truck: !!saved.truck, car: !!saved.car, land: saved.land === 'co' ? 'co' : 'nd' });
+    });
+  }
+  put(patch) { this.setState(patch); this.show(patch); }
+  go(step) { this.setState({ step }); this.show({ night: step === 4 }); }
+  renderVals() {
+    const s = this.state, any = s.truck || s.car;
+    const kinds = [NAMES[s.home], any ? 'auto' : ''].filter(Boolean).join(' and ');
+    const blocked = (s.step === 0 && !s.home) || (s.step === 1 && s.home === 'none' && !any) || (s.step === 2 && !/^\d{5}$/.test(s.zip)) || (s.step === 3 && (!s.name.trim() || s.phone.replace(/\D/g, '').length < 10));
+    const type = (k) => (e) => this.setState({ [k]: e.target.value });
+    return {
+      ...this.shared(), step: s.step, blocked,
+      is0: s.step === 0, is1: s.step === 1, is2: s.step === 2, is3: s.step === 3, is4: s.step === 4,
+      bars: [0, 1, 2, 3].map((i) => ({ c: i < s.step ? '#35744e' : i === s.step ? '#88c62d' : '#dbe5e1' })),
+      homes: HOMES.map(([id, label]) => ({ label, ...look(s.home === id), pick: () => this.put({ home: id }) })),
+      cars: [['truck', 'A truck'], ['car', 'A car']].map(([id, label]) => ({ label, ...look(s[id]), pick: () => this.put({ [id]: !s[id] }) })),
+      states: [['nd', 'North Dakota'], ['co', 'Colorado']].map(([id, label]) => ({ label, ...look(s.land === id), pick: () => this.put({ land: id }) })),
+      zip: s.zip, name: s.name, phone: s.phone, when: s.when,
+      setZip: type('zip'), setName: type('name'), setPhone: type('phone'), setWhen: type('when'),
+      canBack: s.step > 0 && s.step < 4, canNext: s.step < 4,
+      back: () => this.go(s.step - 1), next: () => this.go(s.step + 1),
+      nextLabel: s.step === 3 ? 'Ask for my quote' : s.step === 1 && !any && s.home !== 'none' ? 'Skip' : 'Next',
+      nextBg: blocked ? '#dbe5e1' : '#88c62d', nextFg: blocked ? '#4b666c' : '#02232b',
+      thanks: 'Thanks, ' + (s.name.trim().split(' ')[0] || 'there') + '. We’ll call you.',
+      summary: 'We’ll talk about ' + kinds + ' insurance in ' + (s.land === 'nd' ? 'North Dakota' : 'Colorado') + ' and call ' + s.phone.replace(/\D/g, '').replace(/^1?(\d{3})(\d{3})(\d{4})$/, '($1) $2-$3') + (s.when === 'Any time' ? '.' : ' in the ' + s.when.toLowerCase() + '.')
+    };
+  }
+}

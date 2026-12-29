@@ -1,0 +1,81 @@
+<!--
+title: Home insurance: Mountain State Insurance
+closeLine: Want a second set of eyes on your home policy?
+-->
+<div class="msia-band-mist">
+{{> header}}
+<section class="msia-policy msia-wrap">
+<div class="msia-policy__head">
+<h1 class="msia-h1">Home insurance, from the roof to the front walk</h1>
+<div class="msia-actions">
+<a class="msia-btn msia-btn--white" href="{{officePhoneHref}}">Call {{officePhone}}</a>
+<a class="msia-btn msia-btn--lime" href="{{link:quote}}">Get a home quote</a>
+</div>
+</div>
+<div class="msia-policy__explorer">
+<div class="msia-policy__parts" role="group" aria-label="Parts of a home policy" data-parts>
+<div class="msia-part msia-card is-open" data-part="house">
+<button type="button" class="msia-part__title" aria-expanded="true" aria-controls="msia-part-house">The house</button>
+<div class="msia-part__body" id="msia-part-house"><p>Repairs or rebuilds the house, the attached garage and what’s built into them.</p><p class="msia-part__ask">Ask us: is my roof covered at full replacement cost, or less as it ages?</p></div>
+</div>
+<div class="msia-part msia-card" data-part="buildings">
+<button type="button" class="msia-part__title" aria-expanded="false" aria-controls="msia-part-buildings">Other buildings</button>
+<div class="msia-part__body" id="msia-part-buildings" hidden><p>The shed, the detached garage, the fence. Usually set as a share of the house coverage.</p><p class="msia-part__ask">Ask us: is that share enough for my shop?</p></div>
+</div>
+<div class="msia-part msia-card" data-part="things">
+<button type="button" class="msia-part__title" aria-expanded="false" aria-controls="msia-part-things">Your things</button>
+<div class="msia-part__body" id="msia-part-things" hidden><p>Furniture, clothes, electronics. If you could lift the roof off and shake it, this is what falls out.</p><p class="msia-part__ask">Ask us: do jewelry, tools or guns need to be listed separately?</p></div>
+</div>
+<div class="msia-part msia-card" data-part="liability">
+<button type="button" class="msia-part__title" aria-expanded="false" aria-controls="msia-part-liability">Someone gets hurt</button>
+<div class="msia-part__body" id="msia-part-liability" hidden><p>Liability helps with legal and medical costs if a guest is injured and you’re responsible.</p><p class="msia-part__ask">Ask us: should I carry an umbrella policy on top?</p></div>
+</div>
+<div class="msia-part msia-card" data-part="away">
+<button type="button" class="msia-part__title" aria-expanded="false" aria-controls="msia-part-away">You can’t live there</button>
+<div class="msia-part__body" id="msia-part-away" hidden><p>Helps pay for a place to stay and extra costs while a covered loss gets repaired.</p><p class="msia-part__ask">Ask us: is there a time or dollar limit?</p></div>
+</div>
+</div>
+<div class="msia-policy__picture msia-photo">
+{{> stage poster="stills/whole" alt="A house, garage and yard seen from the street" position="50% 50%"}}
+</div>
+</div>
+</section>
+</div>
+
+<section class="msia-forms msia-wrap">
+<div class="msia-forms__head msia-split">
+<h2 class="msia-h2">HO-3 or HO-5: what’s the difference?</h2>
+<p class="msia-lead">These are the two forms most homeowners choose between. The house is handled about the same. Your belongings are not.</p>
+</div>
+<div class="msia-forms__scroll"><table class="msia-compare">
+<thead><tr><td></td><th scope="col">HO-3</th><th scope="col">HO-5</th></tr></thead>
+<tbody>
+<tr><th scope="row">The house</th><td>Covered for any cause of damage the policy doesn’t exclude</td><td>Covered for any cause of damage the policy doesn’t exclude</td></tr>
+<tr><th scope="row">Your belongings</th><td>Covered only for the causes the policy lists, such as fire or theft</td><td>Covered for any cause the policy doesn’t exclude</td></tr>
+<tr><th scope="row">Often a fit for</th><td>Most homes. It’s the more common form.</td><td>Newer or well-kept homes, and people with more to replace. It usually costs more.</td></tr>
+</tbody></table></div>
+</section>
+
+<section class="msia-exclusions">
+<div class="msia-exclusions__body msia-wrap msia-split">
+<div class="msia-exclusions__intro"><h2 class="msia-h2">What it usually won’t cover</h2><p class="msia-lead">Better to hear it now than from an adjuster. Ask us what can be added.</p></div>
+<ul class="msia-exclusions__list">
+<li><strong>Flood</strong><br><span>Rising water needs its own flood policy, and most have a waiting period.</span></li>
+<li><strong>Earth movement</strong><br><span>Earthquakes, landslides and shifting soil are normally excluded.</span></li>
+<li><strong>Wear and tear</strong><br><span>A 25-year-old roof that finally leaks is maintenance, not a claim.</span></li>
+<li><strong>Sewer and drain backup</strong><br><span>Often left out unless you add it. It’s a common thing to add.</span></li>
+</ul>
+</div>
+</section>
+
+<section class="msia-questions msia-wrap msia-split">
+<h2 class="msia-h2">People ask us</h2>
+<div class="msia-faq">
+<details class="msia-faq__item" open><summary>How much should the house be insured for?</summary><p>What it would cost to rebuild, not what it would sell for. Those two numbers can be far apart.</p></details>
+<details class="msia-faq__item"><summary>Why is there a separate wind and hail deductible?</summary><p>Some policies set one as a percentage of the insured value instead of a flat amount. Ask what yours works out to in dollars.</p></details>
+<details class="msia-faq__item"><summary>Does asking for a quote start my coverage?</summary><p>No. Nothing starts, changes or ends until an authorized representative or the carrier confirms it.</p></details>
+<details class="msia-faq__item"><summary>What should I have ready?</summary><p>Your current policy if you have one, the address, the year the home was built, and the age of the roof.</p></details>
+</div>
+</section>
+
+{{> footer}}

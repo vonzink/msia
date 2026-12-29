@@ -1,0 +1,70 @@
+/* Team page sections, in page order. */
+.msia {
+  /* Lead: Jamy, with phone buttons and a tall photo. */
+  .msia-team-lead {
+    padding-top: 48px;
+    padding-bottom: 112px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 48px 72px;
+  }
+  .msia-team-lead__text {
+    flex: 1 1 460px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 26px;
+  }
+  .msia-team-lead__text p { margin: 0; font-size: 22px; }
+  .msia-team-lead__photo {
+    display: block;
+    flex: 1.1 1 480px;
+    min-width: 0;
+    width: 100%;
+    height: 680px;
+    object-fit: cover;
+    object-position: 48% 0;
+    border-radius: 28px;
+  }
+
+  /* Agent: Robert, with licence numbers and contact links. */
+  .msia-team-agent {
+    padding-top: 120px;
+    padding-bottom: 120px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 48px 88px;
+  }
+  .msia-team-agent__photo {
+    display: block;
+    flex: 1 1 340px;
+    min-width: 0;
+    max-width: 500px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 28px;
+  }
+  .msia-team-agent__text { flex: 1.3 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+
+  /* States: one picture for each state the agency serves. */
+  .msia-team-states { padding-bottom: 128px; display: flex; flex-direction: column; gap: 40px; }
+  .msia-team-states__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr));
+    gap: 40px 20px;
+  }
+  .msia-team-states__item { display: flex; flex-direction: column; gap: 8px; }
+  .msia-team-states__item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 1;
+    object-fit: cover;
+    border-radius: 28px;
+    margin-bottom: 14px;
+  }
+  .msia-team-states__item .msia-h3 { font-size: 32px; line-height: 1.15; }
+  .msia-team-states__item p { margin: 0; }
+}

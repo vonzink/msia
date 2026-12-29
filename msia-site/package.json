@@ -1,0 +1,20 @@
+{
+  "name": "msia-site",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mountain State Insurance Agency website: paste-ready pages for GoHighLevel.",
+  "type": "module",
+  "scripts": {
+    "build": "node build/build.mjs local",
+    "build:ghl": "node build/build.mjs ghl",
+    "typecheck": "tsc --noEmit",
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist/local"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^5.6.0"
+  }
+}

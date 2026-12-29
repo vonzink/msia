@@ -1,0 +1,27 @@
+/* Blocks that more than one page uses. */
+.msia {
+  .msia-band-mist { background: var(--msia-mist); }
+
+  /* Two columns that stack when there is no room. The page sets the gap and padding. */
+  .msia-split {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(480px, 100%), 1fr));
+    align-items: start;
+  }
+
+  /* A row of buttons, for example Call and Get a quote. */
+  .msia-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+  /* Questions and answers built from <details>. Set --msia-faq-rule to change the line colour. */
+  .msia-faq__item { padding: 22px 0 16px; border-bottom: 1px solid var(--msia-faq-rule, var(--msia-rule)); }
+  .msia-faq__item:first-child { padding: 0 0 24px; }
+  .msia-faq__item summary {
+    min-height: 44px;
+    font-family: var(--msia-font-display);
+    font-weight: 500;
+    font-size: 25px;
+    line-height: 1.3;
+  }
+  .msia-faq__item p { margin: 6px 0 10px; }
+  .msia-faq__item:first-child p { margin-bottom: 0; }
+}

@@ -1,0 +1,113 @@
+<!--
+title: Home: Mountain State Insurance
+closeLine: Rather just talk? Call the office.
+-->
+<section class="msia-hero">
+{{> stage poster="stills/hero" alt="A house with a truck in the driveway on the Dakota prairie" position="78% 60%"}}
+{{> header}}
+<div class="msia-hero__text msia-wrap">
+<h1 class="msia-h1">Show us what you own. We’ll help you insure it.</h1>
+<p class="msia-lead">Mountain State is a licensed insurance agency in Bismarck, serving North Dakota and Colorado.</p>
+</div>
+</section>
+
+<div class="msia-builder msia-wrap">
+<div class="msia-builder__panel msia-card" data-builder>
+<fieldset class="msia-builder__group msia-builder__group--wide"><legend>I live in a</legend>
+<div class="msia-builder__options">
+<button type="button" class="msia-choice" data-pick="home" data-value="house" aria-pressed="true">House</button>
+<button type="button" class="msia-choice" data-pick="home" data-value="renters" aria-pressed="false">Apartment</button>
+<button type="button" class="msia-choice" data-pick="home" data-value="condo" aria-pressed="false">Condo</button>
+<button type="button" class="msia-choice" data-pick="home" data-value="manufactured" aria-pressed="false">Manufactured home</button>
+<button type="button" class="msia-choice" data-pick="home" data-value="cabin" aria-pressed="false">Cabin</button>
+</div></fieldset>
+<fieldset class="msia-builder__group"><legend>and drive a</legend>
+<div class="msia-builder__options">
+<button type="button" class="msia-choice" data-toggle="truck" aria-pressed="true">Truck</button>
+<button type="button" class="msia-choice" data-toggle="car" aria-pressed="false">Car</button>
+</div></fieldset>
+<fieldset class="msia-builder__group"><legend>in</legend>
+<div class="msia-builder__options">
+<button type="button" class="msia-choice" data-pick="land" data-value="nd" aria-pressed="true">North Dakota</button>
+<button type="button" class="msia-choice" data-pick="land" data-value="co" aria-pressed="false">Colorado</button>
+</div></fieldset>
+<div class="msia-builder__summary">
+<p aria-live="polite" data-build-line>We’ll talk about home and auto insurance in North Dakota.</p>
+<div class="msia-builder__actions">
+<a class="msia-btn msia-btn--white" href="{{officePhoneHref}}">Call {{officePhone}}</a>
+<a class="msia-btn msia-btn--lime" href="{{link:quote}}" data-keep-build>Get a quote for this</a>
+</div>
+</div>
+</div>
+</div>
+
+<section class="msia-reasons msia-wrap">
+<h2 class="msia-h2">A quote site gives you a list. We give you a person.</h2>
+<div class="msia-reasons__list">
+<div class="msia-reasons__item"><h3 class="msia-h3">You know who to call</h3><p>Jamy Mills manages the agency and is your primary contact. Jamy’s mobile number is on this site, not behind a menu.</p></div>
+<div class="msia-reasons__item"><h3 class="msia-h3">Home and auto, one conversation</h3><p>Tell us about the house and the truck at the same time, so nothing gets left out between two policies.</p></div>
+<div class="msia-reasons__item"><h3 class="msia-h3">Plain answers before you pay</h3><p>We go over what a policy covers, what it leaves out, and what you’d owe if you had to use it.</p></div>
+</div>
+</section>
+
+<section class="msia-places msia-wrap">
+<h2 class="msia-h2">Find your place</h2>
+<div class="msia-places__row">
+<a class="msia-tile msia-tile--large msia-tile--home msia-card msia-tilt" href="{{link:home-insurance}}" data-tilt><img src="{{asset:stills/t-house}}" alt=""><span class="msia-tile__caption"><strong class="msia-tile__name">Home</strong><span class="msia-tile__note">The house, what’s in it, and your liability</span></span></a>
+<a class="msia-tile msia-tile--large msia-tile--auto msia-card msia-tilt" href="{{link:quote}}" data-tilt><img src="{{asset:stills/t-auto}}" alt=""><span class="msia-tile__caption"><strong class="msia-tile__name">Auto</strong><span class="msia-tile__note">Everyone and everything in the driveway</span></span></a>
+</div>
+<div class="msia-places__grid">
+<a class="msia-tile msia-card msia-tilt" href="{{link:quote}}" data-tilt><img src="{{asset:stills/t-renters}}" alt=""><span class="msia-tile__caption"><strong class="msia-tile__name">Renters</strong></span></a>
+<a class="msia-tile msia-card msia-tilt" href="{{link:quote}}" data-tilt><img src="{{asset:stills/t-condo}}" alt=""><span class="msia-tile__caption"><strong class="msia-tile__name">Condo</strong></span></a>
+<a class="msia-tile msia-card msia-tilt" href="{{link:quote}}" data-tilt><img src="{{asset:stills/t-manufactured}}" alt=""><span class="msia-tile__caption"><strong class="msia-tile__name">Manufactured</strong></span></a>
+<a class="msia-tile msia-card msia-tilt" href="{{link:quote}}" data-tilt><img src="{{asset:stills/t-cabin}}" alt=""><span class="msia-tile__caption"><strong class="msia-tile__name">Cabin</strong></span></a>
+</div>
+</section>
+
+<section class="msia-steps">
+<div class="msia-steps__body msia-wrap">
+<h2 class="msia-h2">Three steps from empty lot to lights on</h2>
+<ol class="msia-steps__list">
+<li class="msia-steps__item"><img class="msia-photo" src="{{asset:stills/s1}}" alt="An empty lot"><h3 class="msia-h3">1. Show us what you own</h3><p>Build it on screen in four short steps, or tell us over the phone.</p></li>
+<li class="msia-steps__item"><img class="msia-photo" src="{{asset:stills/s2}}" alt="A house appears on the lot"><h3 class="msia-h3">2. Talk it through</h3><p>A licensed agent calls with the options that may fit and answers your questions.</p></li>
+<li class="msia-steps__item"><img class="msia-photo" src="{{asset:stills/s3}}" alt="The house at night with its lights on and a truck in the driveway"><h3 class="msia-h3">3. You decide</h3><p>Coverage starts only when an authorized representative or the carrier confirms it.</p></li>
+</ol>
+</div>
+</section>
+
+<section class="msia-closing">
+<div class="msia-closing__text">
+<h2 class="msia-h2">Buying a home? Do this before closing week.</h2>
+<p class="msia-lead">Your lender will ask for proof of insurance. See what to do at each step, from accepted offer to keys.</p>
+<a class="msia-btn msia-btn--deep" href="{{link:buying-a-home}}">See the closing timeline</a>
+</div>
+<div class="msia-closing__picture"><img src="{{asset:stills/sold}}" alt="A house with a sold sign in the yard"></div>
+</section>
+
+<section class="msia-meet msia-wrap">
+<img class="msia-meet__photo msia-photo" src="{{asset:photos/jamy}}" alt="Jamy Mills">
+<div class="msia-meet__text">
+<h2 class="msia-h2">Meet Jamy, your primary contact</h2>
+<p class="msia-lead">Jamy Mills is the Agency Manager, with more than 17 years in insurance working with individuals, families and business owners.</p>
+<p class="msia-lead">Office <a href="tel:+17015619400">701.561.9400</a><br>Mobile <a href="tel:+17014005909">701.400.5909</a></p>
+<a class="msia-btn msia-btn--white" href="{{link:team}}">Meet the team</a>
+</div>
+</section>
+
+<section class="msia-proof">
+<div class="msia-proof__body msia-wrap">
+<figure class="msia-proof__review">
+<blockquote>[A real customer review, one or two sentences, in their words]</blockquote>
+<figcaption>[Customer name], [town]</figcaption>
+</figure>
+<div class="msia-proof__carriers">
+<div class="msia-proof__carrier msia-card">Carrier logo</div>
+<div class="msia-proof__carrier msia-card">Carrier logo</div>
+<div class="msia-proof__carrier msia-card">Carrier logo</div>
+<div class="msia-proof__carrier msia-card">Carrier logo</div>
+<div class="msia-proof__carrier msia-card">Carrier logo</div>
+</div>
+</div>
+</section>
+
+{{> footer}}

@@ -1,0 +1,105 @@
+/*
+ * Depth: buttons and choices stand up from the page and press down; cards float.
+ *
+ *   msia-btn     a call to action (link or button). Colour comes from a --navy/--white/--lime/--deep modifier.
+ *   msia-choice  a toggle button; aria-pressed="true" presses it in.
+ *   msia-card    a floating surface with a bevelled edge.
+ *   msia-photo   the card shadow without the bevel, for pictures.
+ *   msia-tilt    leans toward the pointer (see scripts/shared/tilt.ts).
+ *   msia-inset   a field that sits below the surface.
+ */
+.msia {
+  .msia-btn, .msia-choice {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0) 60%);
+    transition: transform 0.16s, box-shadow 0.16s;
+  }
+
+  .msia-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 56px;
+    padding: 0 26px;
+    border-radius: 14px;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 18px;
+    white-space: nowrap;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 4px 0 var(--msia-edge), 0 7px 8px -1px rgba(2, 35, 43, 0.2), 0 16px 26px -8px rgba(2, 35, 43, 0.42);
+  }
+  .msia-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5), 0 6px 0 var(--msia-edge), 0 11px 12px -1px rgba(2, 35, 43, 0.2), 0 24px 34px -10px rgba(2, 35, 43, 0.48);
+  }
+  .msia-btn:active {
+    transform: translateY(4px);
+    box-shadow: inset 0 2px 4px rgba(2, 35, 43, 0.25), 0 0 0 var(--msia-edge), 0 2px 4px rgba(2, 35, 43, 0.3);
+  }
+  .msia-btn:disabled {
+    transform: none;
+    background-image: none;
+    box-shadow: inset 0 1px 2px rgba(2, 35, 43, 0.12);
+  }
+  .msia-btn--small { min-height: 48px; padding: 0 20px; }
+  .msia-btn--navy { background-color: var(--msia-navy); color: #ffffff; --msia-edge: #012832; }
+  .msia-btn--white { background-color: #ffffff; color: var(--msia-navy); --msia-edge: #b4c8c3; }
+  .msia-btn--lime { background-color: var(--msia-lime); color: #02232b; --msia-edge: #5d8f17; }
+  .msia-btn--deep { background-color: var(--msia-deep); color: #ffffff; --msia-edge: #001a20; }
+
+  .msia-choice {
+    min-height: 52px;
+    padding: 0 17px;
+    border: 2px solid #c3d2cd;
+    border-radius: 12px;
+    background-color: #ffffff;
+    color: var(--msia-ink);
+    font-weight: 500;
+    white-space: nowrap;
+    box-shadow: inset 0 1px 0 #ffffff, 0 3px 0 #b4c8c3, 0 9px 16px -6px rgba(2, 35, 43, 0.32);
+  }
+  .msia-choice:hover {
+    transform: translateY(-1px);
+    box-shadow: inset 0 1px 0 #ffffff, 0 4px 0 #b4c8c3, 0 13px 20px -6px rgba(2, 35, 43, 0.36);
+  }
+  .msia-choice[aria-pressed='true'], .msia-choice:active {
+    transform: translateY(3px);
+    background-image: none;
+    box-shadow: inset 0 3px 6px rgba(20, 60, 20, 0.24), inset 0 1px 2px rgba(20, 60, 20, 0.2), 0 1px 0 rgba(255, 255, 255, 0.8);
+  }
+  .msia-choice[aria-pressed='true'] { border-color: var(--msia-navy); background-color: #e4f1d0; }
+
+  .msia-card, .msia-photo {
+    box-shadow: 0 1px 2px rgba(2, 35, 43, 0.16), 0 8px 14px -4px rgba(2, 35, 43, 0.16), 0 34px 54px -20px rgba(2, 35, 43, 0.44);
+  }
+  .msia-card { position: relative; }
+  .msia-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    box-shadow: inset 0 1.5px 0 rgba(255, 255, 255, 0.75), inset 0 -5px 0 rgba(2, 35, 43, 0.13);
+  }
+
+  .msia-tilt {
+    transform: perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(var(--up, 0px));
+    transition: transform 0.25s ease-out, box-shadow 0.25s;
+  }
+  .msia-tilt img {
+    transform: scale(1.07) translate(var(--px, 0px), var(--py, 0px));
+    transition: transform 0.25s ease-out;
+  }
+  .msia-tilt:hover, .msia-tilt:focus-visible {
+    --up: -6px;
+    box-shadow: 0 2px 3px rgba(2, 35, 43, 0.16), 0 16px 24px -6px rgba(2, 35, 43, 0.2), 0 52px 70px -24px rgba(2, 35, 43, 0.55);
+  }
+  .msia-tilt:active { --up: -1px; }
+
+  .msia-inset { box-shadow: inset 0 3px 6px rgba(2, 35, 43, 0.14), 0 1px 0 #ffffff; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .msia-btn, .msia-choice, .msia-tilt, .msia-tilt img { transition: none; }
+    .msia-tilt, .msia-tilt img { transform: none; }
+  }
+}

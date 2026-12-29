@@ -1,0 +1,63 @@
+<!--
+title: Buying a home: Mountain State Insurance
+closeLine: Got a closing date? Let’s line it up.
+-->
+<section class="msia-band-mist">
+{{> header}}
+<div class="msia-buy-head msia-wrap">
+<h1 class="msia-h1">Get insured before you get the keys</h1>
+<p class="msia-lead">Your lender won’t fund the loan without proof of insurance. Here’s what to do, and when.</p>
+</div>
+<div class="msia-buy-stage">
+{{> stage poster="stills/sold" alt="A house with a sold sign in the yard" position="85% 60%"}}
+</div>
+</section>
+
+<section class="msia-timeline msia-wrap" aria-label="Closing timeline">
+<div class="msia-timeline__panel msia-card">
+<div class="msia-timeline__steps" role="group" aria-label="Steps to closing" data-steps>
+<button type="button" class="msia-timeline__step is-reached" data-step="0" aria-pressed="true">Offer accepted</button>
+<button type="button" class="msia-timeline__step" data-step="1" aria-pressed="false">Inspection</button>
+<button type="button" class="msia-timeline__step" data-step="2" aria-pressed="false">Pick a policy</button>
+<button type="button" class="msia-timeline__step" data-step="3" aria-pressed="false">Proof to lender</button>
+<button type="button" class="msia-timeline__step" data-step="4" aria-pressed="false">Keys</button>
+</div>
+<div class="msia-timeline__details" aria-live="polite">
+<div class="msia-timeline__detail" data-step-detail="0"><h2>Call us now, not closing week.</h2><p>All we need to start is the address and your closing date. You’ll have time to compare instead of taking whatever is fastest.</p></div>
+<div class="msia-timeline__detail" data-step-detail="1" hidden><h2>Send us the inspection report.</h2><p>The age of the roof, wiring, plumbing and furnace can all affect price and eligibility. It’s better to find that out here.</p></div>
+<div class="msia-timeline__detail" data-step-detail="2" hidden><h2>Choose your coverage and deductible.</h2><p>We go over the options with you. Your loan sets a minimum. Whether that’s enough for you is a separate question.</p></div>
+<div class="msia-timeline__detail" data-step-detail="3" hidden><h2>Your lender gets the paperwork.</h2><p>They’ll want proof of insurance before the loan funds. The first year is usually paid at or before closing.</p></div>
+<div class="msia-timeline__detail" data-step-detail="4" hidden><h2>The policy starts the day it’s yours.</h2><p>Set the start date to match closing. Then change your address on your auto policy too.</p></div>
+</div>
+</div>
+</section>
+
+<section class="msia-checklist msia-wrap msia-split">
+<div class="msia-checklist__intro">
+<h2 class="msia-h2">Have these handy when you call</h2>
+<p class="msia-lead">Missing a few? Call anyway. We can start with the address.</p>
+<div class="msia-actions"><a class="msia-btn msia-btn--white" href="{{officePhoneHref}}">Call {{officePhone}}</a><a class="msia-btn msia-btn--lime" href="{{link:quote}}">Start a quote</a></div>
+</div>
+<div class="msia-checklist__list" data-checklist>
+<label class="msia-checklist__item"><input type="checkbox" checked>Property address</label>
+<label class="msia-checklist__item"><input type="checkbox">Closing date</label>
+<label class="msia-checklist__item"><input type="checkbox">Year the home was built</label>
+<label class="msia-checklist__item"><input type="checkbox">Age of the roof</label>
+<label class="msia-checklist__item"><input type="checkbox">Your lender’s name and contact</label>
+<label class="msia-checklist__item"><input type="checkbox">Your current auto policy</label>
+<p class="msia-checklist__tally" aria-live="polite" data-tally>1 of 6 ready</p>
+</div>
+</section>
+
+<section class="msia-buy-questions msia-band-mist">
+<div class="msia-buy-questions__body msia-wrap msia-split">
+<h2 class="msia-h2">First-time buyer questions</h2>
+<div class="msia-faq">
+<details class="msia-faq__item" open><summary>Do I have to use the insurance my lender suggests?</summary><p>No. You can choose your own agent and policy, as long as it meets the lender’s requirements.</p></details>
+<details class="msia-faq__item"><summary>Who pays the bill after closing?</summary><p>Often your mortgage company, out of an escrow account you pay into each month. If you don’t have escrow, you pay it yourself.</p></details>
+<details class="msia-faq__item"><summary>What if closing moves?</summary><p>Tell us as soon as you know, so the policy’s start date can be updated to match.</p></details>
+</div>
+</div>
+</section>
+
+{{> footer}}
