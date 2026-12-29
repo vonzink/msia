@@ -24,12 +24,9 @@
       0 0 2px var(--msia-haze), 0 0 5px var(--msia-haze), 0 0 5px var(--msia-haze),
       0 0 10px var(--msia-haze), 0 0 10px var(--msia-haze), 0 0 18px var(--msia-haze);
   }
-  .msia-hero__text .msia-h1 { text-shadow: var(--msia-haze-large); }
-  .msia-hero__text .msia-lead,
+  .msia-hero__text .msia-h1 { max-width: 13em; text-shadow: var(--msia-haze-large); }
   .msia-hero .msia-header__link,
   .msia-hero .msia-header__phone { text-shadow: var(--msia-haze-small); }
-  .msia-hero__text .msia-h1 { max-width: 13em; }
-  .msia-hero__text .msia-lead { margin-top: 20px; max-width: 46em; }
 
   /* Builder: the panel that overlaps the hero and changes the property. */
   .msia-builder { position: relative; z-index: 3; margin-top: -112px; }
