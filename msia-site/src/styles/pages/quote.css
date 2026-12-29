@@ -21,7 +21,7 @@
 
   .msia-quote__top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
   .msia-quote__logo { display: block; }
-  .msia-quote__logo img { display: block; width: 100px; height: auto; }
+  .msia-quote__logo img { display: block; width: 150px; height: auto; }
   .msia-quote__phone { padding: 12px 0; color: var(--msia-navy); font-weight: 600; font-size: 18px; }
   .msia-quote__phone:hover { color: #175b53; }
 
