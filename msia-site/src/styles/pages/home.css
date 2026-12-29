@@ -10,8 +10,23 @@
   }
   /* Lets a drag on the picture pass through the headline to the canvas. */
   .msia-hero__text { position: relative; z-index: 2; padding-top: 36px; pointer-events: none; }
-  .msia-hero__text .msia-h1 { max-width: 13em; }
-  .msia-hero__text .msia-lead { margin-top: 20px; max-width: 46em; }
+  /* A light haze that follows the letters, so the text stays readable on the picture and the
+     picture stays clear everywhere else. Each shadow is repeated: one soft shadow is too
+     faint, and two at the same size build a dense edge. The colour is --msia-mist. */
+  .msia-hero {
+    --msia-haze: rgba(238, 244, 236, 0.95);
+    /* Sized in em, so it grows with the headline. */
+    --msia-haze-large:
+      0 0 0.05em var(--msia-haze), 0 0 0.12em var(--msia-haze), 0 0 0.12em var(--msia-haze),
+      0 0 0.26em var(--msia-haze), 0 0 0.26em var(--msia-haze), 0 0 0.45em var(--msia-haze);
+    /* Sized in px, for body-size text. */
+    --msia-haze-small:
+      0 0 2px var(--msia-haze), 0 0 5px var(--msia-haze), 0 0 5px var(--msia-haze),
+      0 0 10px var(--msia-haze), 0 0 10px var(--msia-haze), 0 0 18px var(--msia-haze);
+  }
+  .msia-hero__text .msia-h1 { max-width: 13em; text-shadow: var(--msia-haze-large); }
+  .msia-hero .msia-header__link,
+  .msia-hero .msia-header__phone { text-shadow: var(--msia-haze-small); }
 
   /* Builder: the panel that overlaps the hero and changes the property. */
   .msia-builder { position: relative; z-index: 3; margin-top: -112px; }

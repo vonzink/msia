@@ -34,9 +34,14 @@ Run all of them from this folder.
 
 ## How a page gets to GHL
 
-1. Host `msia-scene.js` and the files in `assets/`. Put the URLs in `site.config.json`
-   under `targets.ghl` (`sceneUrl`, and one `assetUrls` entry for each asset, for example
-   `"stills/hero": "https://..."`).
+1. `msia-scene.js` and the files in `assets/` are hosted outside GHL, because GHL Media
+   Storage refuses `.js` files. They are in the public repo `vonzink/msia-assets`, served
+   by GitHub Pages at `https://vonzink.github.io/msia-assets/`. `site.config.json` points
+   `targets.ghl.sceneUrl` and `targets.ghl.assetBase` there.
+   After a change to the scene or to an image: run `npm run build`, copy
+   `dist/local/msia-scene.js` and `assets/` into the `msia-assets` repo, commit and push.
+   A different host needs only new values for `sceneUrl` and `assetBase` (or one
+   `assetUrls` entry for each asset when the files do not share a base address).
 2. Run `npm run build:ghl`. The build stops and lists every URL that is missing.
 3. Paste the full contents of `dist/ghl/<page>.html` into one code element on the GHL page.
 

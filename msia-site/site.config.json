@@ -16,8 +16,8 @@
       }
     },
     "ghl": {
-      "sceneUrl": "",
-      "assetUrls": {},
+      "sceneUrl": "https://vonzink.github.io/msia-assets/msia-scene.js",
+      "assetBase": "https://vonzink.github.io/msia-assets/assets/",
       "links": {
         "home": "/",
         "home-insurance": "/home-insurance",
