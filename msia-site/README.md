@@ -44,9 +44,20 @@ Run all of them from this folder.
    `assetUrls` entry for each asset when the files do not share a base address).
 2. Run `npm run build:ghl`. The build stops and lists every URL that is missing.
 3. Paste the full contents of `dist/ghl/<page>.html` into one code element on the GHL page.
+   On macOS, `pbcopy < dist/ghl/<page>.html` puts the block on the clipboard.
+4. Set the padding of the GHL section that holds the code element to 0. The block cannot
+   remove space above itself.
 
 Each block holds the fonts, the CSS, the markup and a small script. Every CSS rule is inside
 `.msia`, so GHL's styles and ours stay apart.
+
+GHL puts a code element in a column with a maximum width (about 1170px). The design goes from
+edge to edge, so each block stretches itself to the full window width when it starts
+(`src/scripts/shared/full-width.ts`). No GHL width setting is necessary.
+
+The menu links in the `ghl` target expect these page paths: `/` (Home), `/home-insurance`,
+`/buying-a-home`, `/quote` and `/team`. They are in `site.config.json` under
+`targets.ghl.links`.
 
 ## Rules
 
